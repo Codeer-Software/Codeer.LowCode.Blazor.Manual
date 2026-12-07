@@ -1,0 +1,132 @@
+<style>
+  .cn { font-family: inherit; color: #1f2937; }
+  .cn-hero { background: linear-gradient(120deg, #052767 0%, #0b6f8f 60%, #2ac0af 100%); color: #fff; border-radius: 14px; padding: 26px 28px; margin: 0 0 18px; }
+  .cn-hero h2 { font-size: 1.7rem; font-weight: 800; margin: 0 0 8px; line-height: 1.35; }
+  .cn-hero p { margin: 0; font-size: 1rem; line-height: 1.75; opacity: .95; }
+  .cn-uses { display: flex; flex-wrap: wrap; gap: 8px; margin: 14px 0 0; }
+  .cn-uses span { background: rgba(255,255,255,.16); border: 1px solid rgba(255,255,255,.35); border-radius: 999px; padding: 3px 12px; font-size: .85rem; }
+  .cn-h { font-size: 1.1rem; font-weight: 700; color: #052767; margin: 0 0 10px; border-left: 4px solid #2ac0af; padding-left: 8px; }
+  .cn-cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 12px; margin: 0 0 22px; }
+  .cn-card { background: #fff; border: 1px solid #e5e7eb; border-radius: 12px; padding: 14px 16px; box-shadow: 0 1px 2px rgba(0,0,0,.04); }
+  .cn-card i { font-size: 1.5rem; color: #2ac0af; }
+  .cn-card b { display: block; color: #052767; font-size: 1rem; margin: 4px 0 4px; }
+  .cn-card p { margin: 0; font-size: .87rem; line-height: 1.65; color: #4b5563; }
+  .cn-flow { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 10px; margin: 0 0 22px; counter-reset: cnstep; }
+  .cn-step { background: #f0fbf9; border-radius: 12px; padding: 12px 14px 12px 46px; position: relative; font-size: .88rem; line-height: 1.6; color: #374151; }
+  .cn-step::before { counter-increment: cnstep; content: counter(cnstep); position: absolute; left: 12px; top: 12px; width: 24px; height: 24px; border-radius: 50%; background: #052767; color: #fff; font-weight: 700; font-size: .85rem; display: flex; align-items: center; justify-content: center; }
+  .cn-step b { display: block; color: #052767; }
+  .cn-svc { background: #fff; border: 1px solid #e5e7eb; border-radius: 14px; padding: 16px 18px; margin: 0 0 16px; box-shadow: 0 1px 2px rgba(0,0,0,.04); }
+  .cn-svc h3 { font-size: 1.15rem; font-weight: 800; color: #052767; margin: 0 0 4px; }
+  .cn-svc h3 small { font-size: .8rem; font-weight: 400; color: #6b7280; margin-left: 8px; }
+  .cn-svc > p { margin: 0 0 8px; font-size: .9rem; line-height: 1.7; color: #374151; }
+  .cn-tags { display: flex; flex-wrap: wrap; gap: 6px; margin: 0 0 12px; }
+  .cn-tags span { background: #eef6ff; color: #052767; border-radius: 999px; padding: 2px 10px; font-size: .78rem; }
+  .cn-shots { display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 12px; }
+  .cn-shots figure { margin: 0; }
+  .cn-shots img { display: block; width: 100%; height: auto; border: 1px solid #d5dfe6; border-radius: 8px; }
+  .cn-shots figcaption { font-size: .8rem; color: #6b7280; margin: 6px 0 0; line-height: 1.5; }
+  .cn-svcs { display: grid; grid-template-columns: repeat(auto-fit, minmax(340px, 1fr)); gap: 16px; margin: 0 0 16px; align-items: start; }
+  .cn-svcs .cn-svc { margin: 0; }
+  .cn-design { margin: 14px 0 0; }
+  .cn-design b { display: block; color: #052767; font-size: .95rem; margin: 0 0 6px; }
+  .cn-note { font-size: .82rem; color: #6b7280; line-height: 1.7; margin: 0 0 22px; }
+  .cn-more { background: #f3f4f6; border-radius: 12px; padding: 14px 18px; font-size: .9rem; line-height: 1.75; color: #374151; margin: 0 0 8px; }
+  .cn-more b { color: #052767; }
+</style>
+<div class="cn">
+  <div class="cn-hero">
+    <h2>kintone も Salesforce も、DB と同じように。</h2>
+    <p>いま使っているクラウドサービスや業務パッケージのデータを、ローコードの画面からそのまま読み書きできます。データを移し替える必要はありません。接続先を登録すれば、あとは DB のテーブルと同じ手順で画面ができあがります。</p>
+    <div class="cn-uses"><span>kintone</span><span>Salesforce</span><span>Oracle NetSuite</span><span>プリザンター</span><span>Claris FileMaker</span><span>desknet's NEO</span></div>
+  </div>
+
+  <p class="cn-h">うれしいこと</p>
+  <div class="cn-cards">
+    <div class="cn-card"><i class="bi bi-table"></i><b>DB と同じ手順で画面ができる</b><p>接続先のアプリやオブジェクトが、デザイナにテーブルとして並びます。選んでモジュールを作れば、一覧・検索・詳細・保存がそのままサービスの読み書きになります。</p></div>
+    <div class="cn-card"><i class="bi bi-diagram-3"></i><b>複数のサービスと DB を 1 つのアプリに</b><p>顧客は kintone、受注は基幹の DB、といった組み合わせも 1 つのアプリにまとめられます。画面ごとに別のシステムを開く必要がなくなります。</p></div>
+    <div class="cn-card"><i class="bi bi-layout-text-window-reverse"></i><b>画面は業務に合わせて自由に</b><p>レイアウト・入力チェック・権限・Excel 帳票・スクリプトなど、ローコードの機能をそのまま使えます。サービス標準の画面では足りない業務画面を、上に載せて作れます。</p></div>
+    <div class="cn-card"><i class="bi bi-plug"></i><b>接続先の改造は不要</b><p>各サービスが公開している API でつなぎます。接続先にプラグインやスクリプトを入れる必要はありません。</p></div>
+    <div class="cn-card"><i class="bi bi-person-check"></i><b>いつものアカウントでログイン</b><p>どのコネクターも、そのサービスのアカウントでアプリにログインできるようにする部品つき。利用者にアプリ用の ID とパスワードを新しく覚えてもらう必要がありません。</p></div>
+    <div class="cn-card"><i class="bi bi-paperclip"></i><b>明細も添付ファイルも</b><p>kintone のテーブルや desknet's NEO の表部品は明細として親と一緒に読み書き。レコードに付いた添付ファイルを扱うフィールドも用意しています。</p></div>
+    <div class="cn-card"><i class="bi bi-code-slash"></i><b>無い接続先は作れる</b><p>コネクターの仕組みは公開しています。ここに無いサービスや社内システムの API にも、C# でコネクターを書いてつなげられます。</p></div>
+  </div>
+
+  <p class="cn-h">つなぐまでの流れ</p>
+  <div class="cn-flow">
+    <div class="cn-step"><b>パッケージを追加</b>アプリとデザイナに、接続先のコネクター (NuGet) を追加します。</div>
+    <div class="cn-step"><b>接続先を登録</b>URL と認証の情報を、データソースとして設定に書きます。</div>
+    <div class="cn-step"><b>定義を取り込む</b>デザイナのメニューから、接続先のアプリ・項目の定義を取り込みます。</div>
+    <div class="cn-step"><b>画面を作る</b>DB のテーブルと同じように、モジュールを作ってレイアウトします。</div>
+  </div>
+
+  <p class="cn-h">対応しているサービス</p>
+  <p class="cn-note">下の画面は、各サービスの検証用の模擬サーバーにつないだサンプルアプリを撮影したものです (このデモサイトからは各サービスに接続していません)。画面のデータは架空のものです。配色は各サービスの雰囲気に合わせて変えてあります。</p>
+
+  <div class="cn-svc">
+    <h3>kintone</h3>
+    <p>kintone のアプリを、そのままモジュールにします。テーブル (サブテーブル) は明細の一覧として、ルックアップは参照として扱えます。</p>
+    <div class="cn-tags"><span>アプリのレコードの読み書き</span><span>テーブルを明細として</span><span>添付ファイル</span><span>同時更新の検出</span><span>kintone のアカウントでログイン</span></div>
+    <div class="cn-shots">
+      <figure><img src="/api/module_data/resource?resource=Connectors/kintone_1.jpg" alt="kintone のアプリのレコードを一覧に表示した画面" loading="lazy" /><figcaption>受注の詳細。kintone のルックアップ・添付ファイル・テーブル (明細) を 1 つの画面で扱えます。</figcaption></figure>
+      <figure><img src="/api/module_data/resource?resource=Connectors/kintone_2.jpg" alt="kintone のレコードの詳細を表示した画面" loading="lazy" /><figcaption>顧客 × 進捗の集計表。kintone のデータをそのまま集計できます。</figcaption></figure>
+    </div>
+    <div class="cn-design">
+      <b>デザイナでは、こう見えます</b>
+      <div class="cn-shots">
+        <figure><img src="/api/module_data/resource?resource=Connectors/kintone_d1.jpg" alt="デザイナで kintone のアプリにつないだモジュールのフィールドの一覧を表示した画面" loading="lazy" /><figcaption>kintone のフィールドが「DB カラム」として並びます。DB につないだモジュールと同じ画面・同じ操作です。</figcaption></figure>
+        <figure><img src="/api/module_data/resource?resource=Connectors/kintone_d2.jpg" alt="デザイナでデータソースに kintone を選び、アプリの一覧から選んでいる画面" loading="lazy" /><figcaption>モジュールを作るときは、データソースに kintone を選んで、アプリをテーブルとして選ぶだけです。</figcaption></figure>
+      </div>
+    </div>
+  </div>
+
+  <div class="cn-svc">
+    <h3>Salesforce</h3>
+    <p>取引先・商談などの標準オブジェクトも、カスタムオブジェクトもモジュールにできます。検索と集計は Salesforce の側で行います。</p>
+    <div class="cn-tags"><span>標準・カスタムオブジェクトの読み書き</span><span>検索・集計</span><span>Salesforce Files</span><span>Salesforce のアカウントでログイン</span></div>
+    <div class="cn-shots">
+      <figure><img src="/api/module_data/resource?resource=Connectors/salesforce_1.jpg" alt="Salesforce の取引先の詳細に、取引先責任者と商談の一覧を表示した画面" loading="lazy" /><figcaption>取引先の詳細。Salesforce Files のファイル、取引先責任者、商談を 1 つの画面にまとめています。</figcaption></figure>
+      <figure><img src="/api/module_data/resource?resource=Connectors/salesforce_2.jpg" alt="Salesforce の商談の金額を取引先とフェーズで集計した画面" loading="lazy" /><figcaption>取引先 × フェーズの集計表。集計は Salesforce の側で行います。</figcaption></figure>
+    </div>
+  </div>
+
+  <div class="cn-svcs">
+    <div class="cn-svc">
+      <h3>Oracle NetSuite</h3>
+      <p>顧客・受注などの NetSuite のレコードをモジュールにします。ERP のデータを見る・入力するための専用の画面を、業務に合わせて作れます。</p>
+      <div class="cn-tags"><span>レコードの読み書き</span><span>検索</span><span>取引の添付ファイル</span><span>NetSuite のアカウントでログイン</span></div>
+      <div class="cn-shots">
+        <figure><img src="/api/module_data/resource?resource=Connectors/netsuite_1.jpg" alt="NetSuite の受注の詳細に、明細と添付ファイルを表示した画面" loading="lazy" /><figcaption>受注の詳細。明細の行と添付ファイルを同じ画面で扱えます。</figcaption></figure>
+      </div>
+    </div>
+    <div class="cn-svc">
+      <h3>プリザンター <small>Pleasanter</small></h3>
+      <p>プリザンターのサイト (記録テーブル・期限付きテーブル) をモジュールにします。選択肢やリンクもデザイナで取り込めます。</p>
+      <div class="cn-tags"><span>サイトのレコードの読み書き</span><span>選択肢・リンクの取り込み</span><span>添付ファイル</span><span>プリザンターのアカウントでログイン (シングルサインオン)</span></div>
+      <div class="cn-shots">
+        <figure><img src="/api/module_data/resource?resource=Connectors/pleasanter_1.jpg" alt="プリザンターの案件の詳細に、添付ファイルと作業の一覧を表示した画面" loading="lazy" /><figcaption>案件の詳細。添付ファイルと、案件にひも付く作業の一覧を同じ画面で扱えます。</figcaption></figure>
+      </div>
+    </div>
+    <div class="cn-svc">
+      <h3>Claris FileMaker</h3>
+      <p>FileMaker Server で共有しているファイルの表をモジュールにします。長く使ってきた FileMaker のデータを、ブラウザの画面から扱えます。</p>
+      <div class="cn-tags"><span>表のレコードの読み書き</span><span>オブジェクトフィールド (ファイル・画像)</span><span>FileMaker のスクリプトの実行</span><span>FileMaker のアカウントでログイン</span></div>
+      <div class="cn-shots">
+        <figure><img src="/api/module_data/resource?resource=Connectors/filemaker_1.jpg" alt="FileMaker の受注の詳細に、明細の一覧を表示した画面" loading="lazy" /><figcaption>受注の詳細。関連する表の明細を、同じ画面で編集できます。</figcaption></figure>
+      </div>
+    </div>
+    <div class="cn-svc">
+      <h3>desknet's NEO <small>AppSuite</small></h3>
+      <p>AppSuite で作ったアプリをモジュールにします。表部品は明細の一覧として、親と一緒に読み書きします。</p>
+      <div class="cn-tags"><span>アプリのデータの読み書き</span><span>表部品を明細として</span><span>添付ファイル</span><span>同時更新の検出</span><span>desknet's NEO のアカウントでログイン</span></div>
+      <div class="cn-shots">
+        <figure><img src="/api/module_data/resource?resource=Connectors/desknets_1.jpg" alt="AppSuite の受注の詳細に、表部品の明細を表示した画面" loading="lazy" /><figcaption>受注の詳細。AppSuite の表部品を、行ごとに編集できる明細として表示しています。</figcaption></figure>
+      </div>
+    </div>
+  </div>
+
+  <div class="cn-more">
+    <b>導入について</b><br />
+    コネクターは NuGet のパッケージ (MIT ライセンス) で、ソースコードと使い方は <a href="https://github.com/Codeer-Software?q=Connectors" target="_blank" rel="noopener">GitHub</a> で公開しています。接続先の版や設定によって動きが変わることがあるので、本番の前に検証用の環境で動作を確かめてからお使いください。
+  </div>
+  <p class="cn-note">記載の製品名・サービス名は、各社の商標または登録商標です。</p>
+</div>
