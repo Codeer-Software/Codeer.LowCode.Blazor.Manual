@@ -5,7 +5,7 @@ SQL の DB ではないデータ (外部のサービスの API など) を、モ
 
 - 実装するのは `IDataSourceConnector` (名前空間 `Codeer.LowCode.Blazor.DataIO.Connectors`)
 - 権限・論理削除・リンク・一覧での検索は、本体が「表と列の言葉の問い合わせ」に直してから渡します。コネクターは、それを自分のサービスの API に訳すだけです
-- 公開しているコネクター ([NetSuite](https://github.com/Codeer-Software/Codeer.LowCode.Blazor.Connectors.NetSuite)・[Pleasanter](https://github.com/Codeer-Software/Codeer.LowCode.Blazor.Connectors.Pleasanter)・[FileMaker](https://github.com/Codeer-Software/Codeer.LowCode.Blazor.Connectors.FileMaker)) はこの口の実装で、ソースが実例になります
+- 公開しているコネクター ([NetSuite](https://github.com/Codeer-Software/Codeer.LowCode.Blazor.Connectors.NetSuite)・[Pleasanter](https://github.com/Codeer-Software/Codeer.LowCode.Blazor.Connectors.Pleasanter)・[FileMaker](https://github.com/Codeer-Software/Codeer.LowCode.Blazor.Connectors.FileMaker)・[kintone](https://github.com/Codeer-Software/Codeer.LowCode.Blazor.Connectors.Kintone)・[desknet's NEO](https://github.com/Codeer-Software/Codeer.LowCode.Blazor.Connectors.DeskNets)・[Salesforce](https://github.com/Codeer-Software/Codeer.LowCode.Blazor.Connectors.Salesforce)) はこの口の実装で、ソースが実例になります
 
 このページは約束の全体を説明します。型とプロパティごとの細かい約束は、それぞれの doc コメントに書いてあります。
 
