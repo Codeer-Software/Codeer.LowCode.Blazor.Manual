@@ -3,6 +3,13 @@ void DetailLayoutDesign_OnAfterInitialization()
     Content.Value = """
         <h1 style="color:#1a73e8;">RichTextField デモ</h1>
         <p><span style="font-size:18px;">書式付きテキスト</span>の編集に対応したフィールドです。</p>
+        <h2 style="color:#d93025;">メンション</h2>
+        <p>
+            行の先頭か空白の後で <b>@</b> を打つと、候補が出ます。続けて名前を打つと絞り込めます。<br>
+            ↑ ↓ で選んで Enter で確定します。<span class="mention" data-mention-all="">@全員</span> も選べます。
+        </p>
+        <p>下の行で試せます。</p>
+        <p><br></p>
         <h2 style="color:#d93025;">文字装飾</h2>
         <p>
             <b>太字</b> / <i>斜体</i> / <u>下線</u> / <s>取り消し線</s> /

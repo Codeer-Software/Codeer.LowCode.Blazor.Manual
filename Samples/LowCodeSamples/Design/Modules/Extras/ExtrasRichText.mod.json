@@ -8,11 +8,29 @@
       "TypeFullName": "Codeer.LowCode.Blazor.Repository.Design.LabelFieldDesign"
     },
     {
-      "Text": "書式付きテキストの編集フィールド。太字・斜体・色・フォントサイズ・リンク・リストなど HTML フォーマットに対応しています。",
+      "Text": "書式付きテキストの編集フィールド。太字・斜体・色・フォントサイズ・リンク・リストなど HTML フォーマットに対応しています。本文で @ を打つと、人をメンションできます。",
       "Name": "Desc",
       "TypeFullName": "Codeer.LowCode.Blazor.Repository.Design.LabelFieldDesign"
     },
     {
+      "SearchCondition": {
+        "SortConditions": [
+          {
+            "Variable": "Name.Value"
+          }
+        ],
+        "ModuleName": "AppUser"
+      },
+      "CanCreate": false,
+      "CanUpdate": false,
+      "CanDelete": false,
+      "Name": "MentionUsers",
+      "TypeFullName": "Codeer.LowCode.Blazor.Repository.Design.ListFieldDesign"
+    },
+    {
+      "MentionListField": "MentionUsers",
+      "MentionDisplayNameField": "Name",
+      "MentionDisplayNameSubField": "Email",
       "Name": "Content",
       "TypeFullName": "Codeer.LowCode.Blazor.Extras.Designs.RichTextFieldDesign"
     }
