@@ -7,7 +7,7 @@
 - 注文 ↔ 領収書
 - ユーザー ↔ 拡張プロフィール
 
-純粋な DB 設計だけ見ると 1:1 は片方向 FK が定石ですが、CLB の `LinkField` / `ModuleField` が **単方向 FK 前提**で動くため、**両側から相手を参照したい**ケースでは双方向 FK にしておく方が CLB の機能を素直に活かせます。
+純粋な DB 設計だけ見ると 1:1 は片方向 FK が定石ですが、Elaphos の `LinkField` / `ModuleField` が **単方向 FK 前提**で動くため、**両側から相手を参照したい**ケースでは双方向 FK にしておく方が Elaphos の機能を素直に活かせます。
 
 ## アプリの作り
 
@@ -38,7 +38,7 @@ mutual_main                       mutual_sub
 | `MutualMain` | `mutual_main` | 親 | `SubSlot` (`ModuleField` → `MutualSub`, `DbColumn=sub_id`) で子を内包 |
 | `MutualSub` | `mutual_sub` | 子 | `Main` (`LinkField` → `MutualMain`, `DbColumn=main_id`) で親を逆参照。`DataOnlyFields` に入れて UI には出さない |
 
-## CLB ではこう作る
+## Elaphos ではこう作る
 
 - 親に `ModuleField`、子に `LinkField` を置いて両側に FK 列を持たせる
 - 親の `.mod.cs` の `OnAfterInitialization` で **新規時に子の親参照に自分のテンポラリ ID をセット**:
@@ -53,11 +53,11 @@ void OnAfterInitialization()
 }
 ```
 
-- 親の Submit を 1 回押すと、CLB が **片方を NULL Insert → 後追い UPDATE で実 ID を埋める**ことで双方向サイクルを自動解決。アプリ側コードに特別な配慮は不要
+- 親の Submit を 1 回押すと、Elaphos が **片方を NULL Insert → 後追い UPDATE で実 ID を埋める**ことで双方向サイクルを自動解決。アプリ側コードに特別な配慮は不要
 
 ## DB の前提条件
 
-- 双方向の FK 列のどちらか (もしくは両方) が **NULL 許容**であること (片方を NULL Insert するため)。NOT NULL 制約が両方に付いてると CLB の解決ロジックでも DB エラーになる
+- 双方向の FK 列のどちらか (もしくは両方) が **NULL 許容**であること (片方を NULL Insert するため)。NOT NULL 制約が両方に付いてると Elaphos の解決ロジックでも DB エラーになる
 
 ## 標準パターン集の対応
 

@@ -1,7 +1,7 @@
 # 承認フローのワークフロー
 
 「**申請を書く → 上長や経理が承認する → 申請者に結果が返る**」という、業務アプリで非常によく登場するワークフロー。
-Codeer.LowCode.Blazor では、拡張ライブラリ Codeer.LowCode.Blazor.Extras の **`ApprovalFlowField`** で作ります。申請書モジュールにフィールドを 1 つ置くと、申請・承認・却下・差し戻し・取り下げ・再申請・回覧確認と、ステッパー形式の進捗表示・コメント・履歴表示が付きます。承認用のテーブルや状態遷移のスクリプトを自分で書く必要はありません。状態の変更はすべてサーバーが検証するので、画面の操作だけで権限のない承認が通ることはありません。
+Elaphos では、拡張ライブラリ Codeer.LowCode.Blazor.Extras の **`ApprovalFlowField`** で作ります。申請書モジュールにフィールドを 1 つ置くと、申請・承認・却下・差し戻し・取り下げ・再申請・回覧確認と、ステッパー形式の進捗表示・コメント・履歴表示が付きます。承認用のテーブルや状態遷移のスクリプトを自分で書く必要はありません。状態の変更はすべてサーバーが検証するので、画面の操作だけで権限のない承認が通ることはありません。
 
 ## アプリの作り
 
@@ -30,7 +30,7 @@ Codeer.LowCode.Blazor では、拡張ライブラリ Codeer.LowCode.Blazor.Extra
 | `ApprovalRoute` / `ApprovalRouteStep` / `ApprovalRouteStepMember` | `approval_routes` / `approval_route_steps` / `approval_route_step_members` | 経路マスタ。ただのモジュールで、`ApprovalRoute.mod.cs` の `Load(経路名)` が経路を組み立てる |
 | enum `ApprovalTargetModule` | ─ | 一覧の「申請種別」列でモジュール名を表示名に読み替える (メンバー名 = 申請書モジュール名) |
 
-## CLB ではこう作る
+## Elaphos ではこう作る
 
 ### 1. 承認モジュール群を生成する (手で作らない)
 

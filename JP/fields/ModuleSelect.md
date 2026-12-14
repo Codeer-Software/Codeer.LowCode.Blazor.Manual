@@ -1,7 +1,7 @@
 # ModuleSelectField
 
 > **このページは旧マニュアルの残置です。**
-> 最新バージョンの Codeer.LowCode.Blazor には `ModuleSelectField` は存在しません。
+> 最新バージョンの Elaphos には `ModuleSelectField` は存在しません。
 > 過去のプロジェクトで利用していた場合は、以下のいずれかへの移行を検討してください。
 
 ## 代替フィールド

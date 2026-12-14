@@ -28,7 +28,7 @@ DB 自体は普通の 1 テーブル。チェック用フィールドは **DB �
 | `BulkProduct` | (なし、表示専用) | 親の一括処理画面 | `Items` (`ListField` → `BulkProductItem`) + 一括処理ボタン |
 | `BulkProductItem` | `BulkProductItems` | 子 (実データ) | `IsSelected` (Boolean、DbColumn 空) でチェック状態を保持 |
 
-## CLB ではこう作る
+## Elaphos ではこう作る
 
 - **親 (`BulkProduct`)** は表示専用モジュール (`DbTable: ""`、`DataSourceName: ""`、`Id` フィールド無し、`CanUpdate: true`)
 - 子 (`BulkProductItem`) に `IsSelected` (BooleanField、DbColumn 空) を用意してチェック状態を保持

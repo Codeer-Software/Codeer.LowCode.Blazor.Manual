@@ -1,17 +1,17 @@
 # Visual Studio Codeを使う
 
 ## 概要
-Codeer.LowCode.Blazorが提供するプロジェクトテンプレートは、
+Elaphosが提供するプロジェクトテンプレートは、
 Visual Studio以外に、Visual Studio Code(以下VS Codeと略す)を使うこともできます。  
 VS Codeを使って、以下のことができます:
-- デザイナ、Webサーバーアプリ等、Codeer.LowCode.Blazorが提供するプロジェクトテンプレートをビルド・デバッグ・発行する
+- デザイナ、Webサーバーアプリ等、Elaphosが提供するプロジェクトテンプレートをビルド・デバッグ・発行する
 - C#/JS/CSS等を用いてローコードアプリに新しい機能を追加する
 
 ## 準備
 - .NET SDK 8.0
 - VS Code
 - VS Code拡張機能 `C# Dev Kit` (Microsoft社製)
-- Codeer.LowCode.Blazorのソリューションテンプレート  
+- Elaphosのソリューションテンプレート  
 以下のURLからクローンできます:
 
 `https://github.com/Codeer-Software/Codeer.LowCode.Blazor.Manual/tree/main/ProjectTemplates/CodeerLowCodeBlazor/CodeerLowCodeBlazorTemplate`

@@ -4,7 +4,7 @@ AIの機能はテンプレートで出力したコードで実現しています
 ## 必要なものと設定
 - OpenAIやAzure Open AI等のサブスクリプション
 - 開発Windowsの環境変数へEndPoint・Key・Modelの登録
-- Codeer.LowCode.BlazorのサーバープロジェクトでEndPoint・Key・Modelの登録
+- ElaphosのサーバープロジェクトでEndPoint・Key・Modelの登録
 - PDF/画像分析を使用する場合はDocumentAnalysisEndPoint及びDocumentAnalysisKeyの登録も必要
 ## 設定方法
 以下のステップは、Azure Open AI等のEndPointとKeyが取得済みであることを前提とします。
@@ -26,7 +26,7 @@ AIの機能はテンプレートで出力したコードで実現しています
    変数値：使用するチャットモデル名（例：gpt-4o、gpt-4o-mini など）
    ```
    変数名はデフォルトで上記となりますが、変更することが可能です。
-   Codeer.LowCode.BlazorのデザイナプロジェクトのApp.xaml.csで変更できます。
+   ElaphosのデザイナプロジェクトのApp.xaml.csで変更できます。
 
    ```C#
            protected override void OnStartup(StartupEventArgs e)
@@ -37,8 +37,8 @@ AIの機能はテンプレートで出力したコードで実現しています
             //...
            }
    ```
-## Codeer.LowCode.Blazorのサーバープロジェクトの設定(開発環境)
-1. Codeer.LowCode.Blazorのテンプレートで作成されたソリューションをVisual Studioで開きます
+## Elaphosのサーバープロジェクトの設定(開発環境)
+1. Elaphosのテンプレートで作成されたソリューションをVisual Studioで開きます
 2. サーバープロジェクトのappsettings.Development.jsonをひらきます
 3. 以下の項目を実際の値に設定します
 ```JSON

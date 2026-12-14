@@ -15,7 +15,7 @@
 soft_delete_items
 ├── id            PK
 ├── name          TEXT
-└── LogicalDelete BOOLEAN  ← CLB 予約名 (この綴りでないと動かない)
+└── LogicalDelete BOOLEAN  ← Elaphos 予約名 (この綴りでないと動かない)
 ```
 
 ## モジュールとテーブルの対応
@@ -27,16 +27,16 @@ soft_delete_items
 | `DeletedAtItem` / `DeletedAtItemAdmin` | `deleted_at_items` | 削除時刻 (`DeletedAt`) を自動記録するバリエーション (標準パターン集)。下記参照 |
 | `AuditDeleteItem` / `AuditDeleteItemAdmin` | `audit_delete_items` | 削除者 + 削除時刻 (`Deleter` + `DeletedAt`) を自動記録する監査バリエーション (「認証・権限」グループ)。下記参照 |
 
-## CLB ではこう作る
+## Elaphos ではこう作る
 
-- `BooleanFieldDesign` を作って **`Name` を必ず `"LogicalDelete"`** にする (CLB の予約名)
-- これだけで CLB の削除ボタンが **`UPDATE SET LogicalDelete = true`** に変わる
+- `BooleanFieldDesign` を作って **`Name` を必ず `"LogicalDelete"`** にする (Elaphos の予約名)
+- これだけで Elaphos の削除ボタンが **`UPDATE SET LogicalDelete = true`** に変わる
 - 一覧表示時も `LogicalDelete = false` で自動フィルタされる
 - UI には出さず Fields にだけ定義 (一覧で空セルになるので)
 
 ## バリエーション: 削除時刻・削除者を自動記録する (DeletedAt / Deleter)
 
-`LogicalDelete` (Boolean) の代わりに、削除の **時刻** と **実行者** を記録する予約名フィールドを置くと、CLB が論理削除時に自動でセットする。Boolean フラグは無くてもよい (`DeletedAt` か `Deleter` のいずれかがあれば論理削除扱いになり、`DeletedAt`／`Deleter` が値を持つ行＝削除済みとして一覧から自動除外される)。
+`LogicalDelete` (Boolean) の代わりに、削除の **時刻** と **実行者** を記録する予約名フィールドを置くと、Elaphos が論理削除時に自動でセットする。Boolean フラグは無くてもよい (`DeletedAt` か `Deleter` のいずれかがあれば論理削除扱いになり、`DeletedAt`／`Deleter` が値を持つ行＝削除済みとして一覧から自動除外される)。
 
 | フィールド名 (予約名) | 型 | 論理削除時の自動動作 |
 |---|---|---|
@@ -76,10 +76,10 @@ soft_delete_items
 
 ## 落とし穴
 
-- フィールド名は必ず `LogicalDelete` の綴り。`IsDeleted` 等の任意名だと CLB の自動動作が効かない
+- フィールド名は必ず `LogicalDelete` の綴り。`IsDeleted` 等の任意名だと Elaphos の自動動作が効かない
 - 管理画面用は **別モジュール (同じテーブルを参照)** + Boolean 名を予約名以外にして自動フィルタを回避
 - `DeletedAt` は **DateTime**、`Deleter` は **Link (→ AppUser)** で作る。型が違うと削除マーカーとして認識されない
-- `Deleter` / `DeletedAt` は論理削除時に CLB が自動でセットするので、スクリプトで代入する必要はない (`Creator`/`CreatedAt` と同じ)
+- `Deleter` / `DeletedAt` は論理削除時に Elaphos が自動でセットするので、スクリプトで代入する必要はない (`Creator`/`CreatedAt` と同じ)
 
 ## 関連ドキュメント
 

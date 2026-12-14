@@ -26,7 +26,7 @@ products
 |---|---|---|
 | `Product` | `products` | `Id` (IdField) ↔ `id` / `Code` (Text) ↔ `code` / `Name` (Text) ↔ `name` / `Price` (Number) ↔ `price` |
 
-## CLB ではこう作る
+## Elaphos ではこう作る
 
 1モジュール = 1テーブル。`DataSourceName` + `DbTable` を指定し、`IdFieldDesign` + 各カラムに対応する Field + `SubmitButton` を並べる。
 

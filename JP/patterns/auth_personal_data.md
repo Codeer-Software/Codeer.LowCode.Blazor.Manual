@@ -17,12 +17,12 @@ personal_memos
 ├── Id           PK
 ├── Title        TEXT
 ├── Body         TEXT
-├── Creator      INT (FK → AppUser)  ← 予約名で CLB が自動セット
+├── Creator      INT (FK → AppUser)  ← 予約名で Elaphos が自動セット
 ├── CreatedAt    DATETIME
 └── ...
 ```
 
-「誰が作成したか」を表す `Creator` 列は CLB の予約名で Submit 時に自動的にログインユーザー ID がセットされる。
+「誰が作成したか」を表す `Creator` 列は Elaphos の予約名で Submit 時に自動的にログインユーザー ID がセットされる。
 
 ## モジュールとテーブルの対応
 
@@ -31,7 +31,7 @@ personal_memos
 | `PersonalMemo` | `personal_memos` | `DataReadCondition` / `DataWriteCondition` で「`Creator == CurrentUser.Id`」を宣言 → DB クエリにフィルタが自動付与 |
 | `MyTask` | `my_tasks` | `OnSearchInitialization` で `担当者.SearchValue = CurrentUser.Id.Value` をセット (権限フィルタではない、デフォルト表示の話) |
 
-## CLB ではこう作る
+## Elaphos ではこう作る
 
 ### 厳格な権限フィルタ (PersonalMemo 系)
 
@@ -40,7 +40,7 @@ personal_memos
 - `Variable: CurrentUser.Id.Value`
 - `Comparison: Equal`
 
-を設定。これで CLB が **全 SELECT / UPDATE / DELETE クエリに `WHERE Creator = ?` を自動付与**する。本人以外の URL 直アクセスでも見えない・編集できない。
+を設定。これで Elaphos が **全 SELECT / UPDATE / DELETE クエリに `WHERE Creator = ?` を自動付与**する。本人以外の URL 直アクセスでも見えない・編集できない。
 
 ### デフォルト表示の絞り込み (MyTask 系)
 
@@ -58,7 +58,7 @@ personal_memos
 ## 落とし穴
 
 - `DataReadCondition` は**サーバー側で SQL に自動付与**される (= URL 直接アクセスでも漏れない)。逆に `OnSearchInitialization` は**画面の初期値**にすぎず権限ではない (検索条件を変えれば他人のデータも見える)。**「権限としての絞り込み」と「便利さのためのデフォルト」は明確に使い分ける**こと
-- `Creator` / `CreatedAt` / `Updater` / `UpdatedAt` は CLB 予約名なのでスクリプトで `Creator.Value = CurrentUser.Id.Value` のような代入は不要 (CLB が自動でセットする)
+- `Creator` / `CreatedAt` / `Updater` / `UpdatedAt` は Elaphos 予約名なのでスクリプトで `Creator.Value = CurrentUser.Id.Value` のような代入は不要 (Elaphos が自動でセットする)
 
 ## 関連ドキュメント
 

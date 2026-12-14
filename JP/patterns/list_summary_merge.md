@@ -34,7 +34,7 @@ sales
 | `Sales` | `sales` | 通常の CRUD モジュール |
 | `SalesReport` (画面) | なし | `Items` (ListField → `Sales`)。検索条件の並び順で `Category` → `SubCategory` の順にソート |
 
-## CLB ではこう作る
+## Elaphos ではこう作る
 
 デザイン側は通常の ListField と List レイアウトだけで、小計・合計行とセル結合は**すべてスクリプトで設定**します。
 製品が用意するのは「列に揃った表示専用の行」と「セル結合」で、集計値の計算はスクリプトで行います。

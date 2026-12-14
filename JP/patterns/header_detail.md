@@ -30,11 +30,11 @@ orders                     order_details
 | `Order` | `orders` | 親 (ヘッダ) | `Details` (`DetailListField` → `OrderDetail`) で子を内包 |
 | `OrderDetail` | `order_details` | 子 (明細) | `OrderId` (`LinkField` → `Order`) で親を参照 |
 
-## CLB ではこう作る
+## Elaphos ではこう作る
 
 - 親 (`Order`) の Detail Layout に **`DetailListField`** を置く。`SearchCondition` で「`OrderId.Value == this.Id.Value`」の条件を書いて子を逆引き
 - 子 (`OrderDetail`) には `LinkField` (DbColumn=`order_id`) で親への FK を持たせる
-- 親の Submit で **子の Add/Update/Delete を 1 トランザクションでまとめて保存** (CLB が自動処理)
+- 親の Submit で **子の Add/Update/Delete を 1 トランザクションでまとめて保存** (Elaphos が自動処理)
 
 ## 標準パターン集の対応
 

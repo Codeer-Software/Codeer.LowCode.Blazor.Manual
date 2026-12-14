@@ -80,7 +80,7 @@ void SaveButton_OnClick()
 
 PasswordField が扱うのは**画面での入力**のみで、DB への保存・検証はサーバー側 (**CustomizedModuleDataIO** / **PasswordHashHelper**) で行われます。ハッシュ / ソルトをどの列に書くかは、ユーザーモジュールでは **LoginAccountContractField** (ログインアカウント契約) の `PasswordField`、それ以外のモジュール (パスワード変更ダイアログなど) では **PasswordHashField** が宣言します。
 
-この構成は Visual Studio テンプレート（`Codeer.LowCode.Blazor`）で新規作成したソリューションに最初から含まれています。デザイナの各テンプレートに入っている `AppUser` モジュールも、この仕組みでパスワードを保存しています。
+この構成は Visual Studio テンプレート（`Elaphos`）で新規作成したソリューションに最初から含まれています。デザイナの各テンプレートに入っている `AppUser` モジュールも、この仕組みでパスワードを保存しています。
 
 > ログイン機能を外したホストでは PasswordHashField はどの認証とも結び付かないため、自前の認証と繋ぎ込まない限り意味を持ちません。
 

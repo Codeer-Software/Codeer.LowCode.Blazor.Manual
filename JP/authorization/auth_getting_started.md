@@ -2,14 +2,14 @@
 
 ログインは最初から入っています。この記事は、初期ユーザー・ユーザー管理・標準パターン集の認証 / 権限 / 承認サンプルの動かし方です。
 
-Codeer.LowCode.Blazor では、Visual Studio テンプレートで作るソリューションも、デザイナのテンプレートも、すべてログインを前提に作られています。「認証付きにするために何かを選ぶ」必要はなく、作ったらそのままログイン画面から始まります。
+Elaphos では、Visual Studio テンプレートで作るソリューションも、デザイナのテンプレートも、すべてログインを前提に作られています。「認証付きにするために何かを選ぶ」必要はなく、作ったらそのままログイン画面から始まります。
 認証・認可の仕組みそのものは [認証 / 認可の概要](authorization.md) を、認可設定の手順は [チュートリアル: 認可を設定する](../tutorials/tutorial_auth.md) を参照してください。認証方式の追加 (Entra ID / Google / AWS Cognito / 二要素認証) は [Extras の認証ドキュメント](https://github.com/Codeer-Software/Codeer.LowCode.Blazor.Extras/blob/main/docs/Authentication.md) にあります。
 
 ## 全体の流れ
 
 | 手順 | やること |
 |---|---|
-| 1 | Visual Studio で **Codeer.LowCode.Blazor** テンプレートからソリューションを作成 |
+| 1 | Visual Studio で **Elaphos** テンプレートからソリューションを作成 |
 | 2 | ビルドしてデザイナと Web アプリ（Server）を起動 |
 | 3 | デザイナの新規プロジェクトでテンプレートを選択（どれもログイン付き） |
 | 4 | デプロイしてブラウザから **admin / admin** でログイン |
@@ -20,7 +20,7 @@ Codeer.LowCode.Blazor では、Visual Studio テンプレートで作るソリ�
 
 ## Step 1. Visual Studio でソリューションを作成
 
-Visual Studio の「新しいプロジェクトの作成」で `Codeer.LowCode.Blazor` を検索し、**Codeer.LowCode.Blazor** を選んでソリューションを作成します。
+Visual Studio の「新しいプロジェクトの作成」で `Elaphos` を検索し、**Elaphos** を選んでソリューションを作成します。
 
 作成したソリューションには、認証まわりのユーザーコードが最初から含まれています。
 

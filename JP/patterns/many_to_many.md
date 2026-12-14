@@ -31,7 +31,7 @@ articles            article_tags                tags
 | `ArticleTag` | `article_tags` | 中間 (紐付け) | `ArticleId` (Link → `Article`) + `TagId` (Link → `Tag`) |
 | `Tag` | `tags` | 相手 (マスタ) | 通常の CRUD モジュール |
 
-## CLB ではこう作る
+## Elaphos ではこう作る
 
 - 中間モジュール (`ArticleTag`) に **`LinkField` を2つ** (両側への FK)
 - 本体 (`Article`) の Detail に `DetailListField` で中間を内包。`SearchCondition` で「`ArticleTag.ArticleId == this.Id.Value`」で逆引き

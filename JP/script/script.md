@@ -1,6 +1,6 @@
 # スクリプト
 
-Codeer.LowCode.Blazor のスクリプトは、**C# とほぼ同じ構文で書ける軽量スクリプト**です。
+Elaphos のスクリプトは、**C# とほぼ同じ構文で書ける軽量スクリプト**です。
 デザイナで Field やイベントを選んで、画面の挙動をカスタマイズします。
 
 <img src="../overview/images/script_summary.png">

@@ -2,7 +2,7 @@
 
 現在開いているプロジェクトをSeleniumでテストするためのPageObjectを生成します。
 TestAssistantProと合わせて利用することでより簡単に自動テストを作成できます。
-ソースコードは [Codeer.LowCode.Blazor.Templates](https://marketplace.visualstudio.com/items?itemName=Codeer.LowCodeBlazor) から出力したソリューションに含まれていてコードを書き換えることでカスタマイズできます。ソースコード生成時の仕様を記載します。
+ソースコードは [Elaphos Templates](https://marketplace.visualstudio.com/items?itemName=Codeer.LowCodeBlazor) から出力したソリューションに含まれていてコードを書き換えることでカスタマイズできます。ソースコード生成時の仕様を記載します。
 
 ※ Common Fields 以外に独自に作成したFieldを利用する場合はそのFieldに対応したDriverを作成する必要があります。
 

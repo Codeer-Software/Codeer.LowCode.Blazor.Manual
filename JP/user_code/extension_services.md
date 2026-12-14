@@ -2,7 +2,7 @@
 
 カスタム Field や ProCode コンポーネントから、**自分で作ったサービスクラス**を使う方法を説明します。
 
-Codeer.LowCode.Blazor は標準の DI（Dependency Injection）の仕組みをそのまま使っています。
+Elaphos は標準の DI（Dependency Injection）の仕組みをそのまま使っています。
 自作のサービスを DI コンテナに登録しておけば、カスタム Field・コードビハインド・ProCode コンポーネントのどこからでも同じインスタンスに到達できます。
 
 - 複数の ProCode コンポーネント間で状態を共有したい

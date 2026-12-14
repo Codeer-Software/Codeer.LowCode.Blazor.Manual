@@ -38,7 +38,7 @@ ReplaceAllSamples            ReplaceAllItems
 | `ReplaceAllSample` | `ReplaceAllSamples` | 親 (見積)。明細 `ListField` の `ReplaceMode: "All"` |
 | `ReplaceAllItem` | `ReplaceAllItems` | 子 (明細)。`CreatedAt` で作り直しを可視化 |
 
-### CLB ではこう作る
+### Elaphos ではこう作る
 
 - 親の明細 `ListField` に **`ReplaceMode: "All"`** を設定。それ以外は通常のヘッダ詳細 (1:N) と同じ
 - 削除対象は `ListField` の `SearchCondition` (= 親 Id で絞る条件) に一致する範囲。**他の親の明細には影響しない**
@@ -81,7 +81,7 @@ Seats
 | `SeatReplaceSample` | (なし、表示専用) | 親画面。`Seats` (`ListField`) の `ReplaceMode: "UpdateAsDeleteInsert"` |
 | `Seat` | `Seats` | 子 (実データ)。`SeatNo` に UNIQUE 制約 |
 
-### CLB ではこう作る
+### Elaphos ではこう作る
 
 - `ListField` に **`ReplaceMode: "UpdateAsDeleteInsert"`** を設定
 - 影響を受けるのは**変更した行だけ**。未変更行はそのまま、新規行は通常どおり追加、UI で削除した行は削除される

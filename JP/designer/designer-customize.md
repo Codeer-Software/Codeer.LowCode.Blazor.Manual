@@ -22,7 +22,7 @@ Designerにメニューとその処理を追加できます。<br/>
 DesignerEnvironment.AAddMainMenu(Action handler, params string[] menuLocation);<br/>
 handlerはメニューをクリックしたときの処理で、menuLocationは階層型でメニューを指定できます。
 
- [Codeer.LowCode.Blazor.Templates](https://marketplace.visualstudio.com/items? から作成したコードには以下のメニュー機能がコードで追加されています。実装時のサンプルとして参照してください。
+ [Elaphos Templates](https://marketplace.visualstudio.com/items? から作成したコードには以下のメニュー機能がコードで追加されています。実装時のサンプルとして参照してください。
 - [Export PageObject](export_pageobject.md)
 
 ```cs

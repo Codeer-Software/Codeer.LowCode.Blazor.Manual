@@ -21,7 +21,7 @@ import_exports
 └── record_date  DATE
 ```
 
-通常の CRUD テーブル。アップロード/ダウンロードは CLB の標準機能で自動処理される。
+通常の CRUD テーブル。アップロード/ダウンロードは Elaphos の標準機能で自動処理される。
 
 ## モジュールとテーブルの対応
 
@@ -29,7 +29,7 @@ import_exports
 |---|---|---|
 | `ImportExport` | `ImportExports` | PageFrame の Link 側で `CanBulkDataUpdate: true` (アップロード) + `CanBulkDataDownload: true` (ダウンロード) を有効化 |
 
-## CLB ではこう作る
+## Elaphos ではこう作る
 
 - 通常の CRUD モジュールとして定義
 - **PageFrame の Link** の `ListPageDesign` で `CanBulkDataUpdate` / `CanBulkDataDownload` を `true` にすると、一覧ページにアイコンボタンが出る

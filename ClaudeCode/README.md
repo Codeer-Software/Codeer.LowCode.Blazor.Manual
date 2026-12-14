@@ -1,6 +1,6 @@
 # Claude Code ワークスペース (AIForDesigner)
 
-Claude Code で Codeer.LowCode.Blazor のデザインファイル (JSON / SQL / C# スクリプト) を作成・編集するためのワークスペースは、
+Claude Code で Elaphos のデザインファイル (JSON / SQL / C# スクリプト) を作成・編集するためのワークスペースは、
 **デザイナから展開する方式**に変わりました。このリポジトリからのコピー配布は終了しています。
 
 ## 使い方

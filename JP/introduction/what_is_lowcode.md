@@ -1,6 +1,6 @@
-# Codeer.LowCode.Blazor とは
+# Elaphos とは
 
-Codeer.LowCode.Blazor は、**Blazor アプリにローコード機能を組み込むためのライブラリ**です。
+Elaphos は、**Blazor アプリにローコード機能を組み込むためのライブラリ**です。
 デザイナ（WPF 製のビジュアルエディタ）で画面やデータモデルを設定し、ホットリロードで Web アプリに即座に反映できます。
 
 <img width=800 src="../../Image/BlazorDesignerVs.png">

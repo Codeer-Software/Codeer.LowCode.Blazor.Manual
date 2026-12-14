@@ -32,7 +32,7 @@ projects                phases                          tasks
 | `Phase` | `Phases` | 子 (中間) | `ProjectId` で親を指す + `Tasks` (`ListField` → `Task`) で孫を逆引き |
 | `Task` | `Tasks` | 孫 (最深) | `PhaseId` で親を指す |
 
-## CLB ではこう作る
+## Elaphos ではこう作る
 
 各層に `ListField` を置いて、その下の層を `SearchCondition` で逆引き表示する:
 

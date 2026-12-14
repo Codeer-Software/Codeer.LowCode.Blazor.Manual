@@ -5,7 +5,7 @@
 
 ソフトウェアライセンス契約書の内容をご確認ください。 
 
-Codeer.LowCode.Blazorの使用ライセンスの詳細については、[こちら](https://www.nuget.org/packages/Codeer.LowCode.Blazor/1.0.9/License)をご覧ください。
+Elaphosの使用ライセンスの詳細については、[こちら](https://www.nuget.org/packages/Codeer.LowCode.Blazor/1.0.9/License)をご覧ください。
 日本語版は[こちら](../LicenseJP.md)です。  
 本契約の英語版とその翻訳版の間に何らかの齟齬または相違が生じた場合、英語版が優先され本契約の意味を規律するものとします。
 

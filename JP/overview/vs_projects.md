@@ -1,19 +1,19 @@
 # Visual Studio ソリューションおよびデプロイ
 ## 概要
-[Codeer.LowCode.Blazor.Templates](https://marketplace.visualstudio.com/items?itemName=Codeer.LowCodeBlazor)を使ってVisual Studioソリューションを作成すれば、複数のプロジェクトに含まれる「**ユーザーコード**」が出力されます。
+[Elaphos Templates](https://marketplace.visualstudio.com/items?itemName=Codeer.LowCodeBlazor)を使ってVisual Studioソリューションを作成すれば、複数のプロジェクトに含まれる「**ユーザーコード**」が出力されます。
 テンプレートは 2 種類です。
 
 | テンプレート | 内容 |
 |---|---|
-| `Codeer.LowCode.Blazor` | Blazor WebAssembly クライアント + ASP.NET Core サーバー + デザイナ。ログイン機能（Cookie 認証。外部 IdP・二要素認証は設定で追加）を含む。**通常はこちら** |
-| `Codeer.LowCode.Blazor.Maui` | .NET MAUI（Android / iOS）クライアントのみ。上のテンプレートで作ったサーバーに接続するスマートフォンアプリ |
+| `Elaphos` | Blazor WebAssembly クライアント + ASP.NET Core サーバー + デザイナ。ログイン機能（Cookie 認証。外部 IdP・二要素認証は設定で追加）を含む。**通常はこちら** |
+| `Elaphos (MAUI)` | .NET MAUI（Android / iOS）クライアントのみ。上のテンプレートで作ったサーバーに接続するスマートフォンアプリ |
 
 <img width=800 src="../../Image/Project_Templetes.png">
 
 同じ内容のソリューションは [Starter リポジトリ](https://github.com/Codeer-Software/Codeer.LowCode.Blazor.Starter) からも入手できます（Claude Code に環境構築を任せる場合もこのリポジトリを使います）。
 
 ## プロジェクトの種類と役割
-### Web ソリューション（Codeer.LowCode.Blazor）
+### Web ソリューション（Elaphos）
 
 <img width=800 src="../../Image/step2.png">
 
@@ -27,7 +27,7 @@
 
 これらのプロジェクトに[プロコード](procode.md)を格納することが可能です。
 
-### MAUI テンプレート（Codeer.LowCode.Blazor.Maui）
+### MAUI テンプレート（Elaphos (MAUI)）
 
 | Project | 説明 |
 | --------------- | --------------- |

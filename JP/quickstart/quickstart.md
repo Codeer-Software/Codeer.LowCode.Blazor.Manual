@@ -43,7 +43,7 @@ Visual Studio のテンプレートから、サンプル入りのプロジェク
 
 Visual Studio Marketplace から拡張機能をインストールします。
 
-- [Codeer.LowCode.Blazor.Templates](https://marketplace.visualstudio.com/items?itemName=Codeer.LowCodeBlazor)
+- [Elaphos Templates](https://marketplace.visualstudio.com/items?itemName=Codeer.LowCodeBlazor)
 
 インストール後は Visual Studio を再起動してください。
 
@@ -51,13 +51,13 @@ Visual Studio Marketplace から拡張機能をインストールします。
 
 ## Step 2. プロジェクトを作成
 
-Visual Studio の「新しいプロジェクトの作成」から `Codeer.LowCode.Blazor` を検索します。
-テンプレートは 2 種類あります。**まずは `Codeer.LowCode.Blazor` を選んでください。**
+Visual Studio の「新しいプロジェクトの作成」から `Elaphos` を検索します。
+テンプレートは 2 種類あります。**まずは `Elaphos` を選んでください。**（拡張機能の版が古い場合、テンプレート名は `Codeer.LowCode.Blazor` / `Codeer.LowCode.Blazor.Maui` と表示されます）
 
 | テンプレート | 内容 |
 |---|---|
-| `Codeer.LowCode.Blazor` | Blazor WebAssembly クライアント + ASP.NET Core サーバー + デザイナ。ログイン機能（Cookie 認証。ユーザーテーブルでパスワードを照合。Entra ID などの外部ログインや二要素認証は設定で追加）を最初から含む |
-| `Codeer.LowCode.Blazor.Maui` | .NET MAUI（Android / iOS）クライアントのみ。上のテンプレートで作ったサーバーに接続するスマートフォンアプリ |
+| `Elaphos` | Blazor WebAssembly クライアント + ASP.NET Core サーバー + デザイナ。ログイン機能（Cookie 認証。ユーザーテーブルでパスワードを照合。Entra ID などの外部ログインや二要素認証は設定で追加）を最初から含む |
+| `Elaphos (MAUI)` | .NET MAUI（Android / iOS）クライアントのみ。上のテンプレートで作ったサーバーに接続するスマートフォンアプリ |
 
 ログイン機能はすべてのソリューションに含まれます。デザイナのテンプレートもすべてログインを前提に作られているので、Visual Studio 側で選び分ける必要はありません。
 ログイン画面が不要な構成にする方法は [Starter リポジトリ](https://github.com/Codeer-Software/Codeer.LowCode.Blazor.Starter) の `CLAUDE.md`「認証を外す」にあります。
@@ -117,7 +117,7 @@ Visual Studio の「新しいプロジェクトの作成」から `Codeer.LowCod
 ## Step 6. デザイナで変更してみる
 
 デザイナで設定を少しだけ変えて、![デプロイボタン](../../Image/Design_Deploy_Icon.png)ボタンを押してみてください。**Web アプリに即座に反映**されます。
-このサイクルが Codeer.LowCode.Blazor の基本的な開発スタイルです。
+このサイクルが Elaphos の基本的な開発スタイルです。
 
 ---
 

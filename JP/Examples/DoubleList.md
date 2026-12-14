@@ -10,7 +10,7 @@ Recipeの項目を選択しますと、選択されたRecipeのCookingリスト�
 
 ## 0. サンプル環境
 このサンプルを実行するには以下の環境が必要です：
-- Codeer.LowCode.Blazor DesignerのGettingStartedテンプレートでデザイナプロジェクトを作成されている
+- Elaphos DesignerのGettingStartedテンプレートでデザイナプロジェクトを作成されている
 - RecipeとCooking Stepのモジュールが存在する
 
 ## 1. [デザイナ](../designer/designer.md)フィールドプロパティ設定

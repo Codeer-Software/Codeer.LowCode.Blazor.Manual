@@ -223,7 +223,7 @@ product ─┬──→ purchase_order_detail ←── purchase_order ──→
 
 ## 作るときのポイント
 
-CLB で同等のテンプレートを 1 から組むときに重要な設計判断:
+Elaphos で同等のテンプレートを 1 から組むときに重要な設計判断:
 
 ### 在庫を専用テーブルで保持する
 
@@ -243,7 +243,7 @@ CLB で同等のテンプレートを 1 から組むときに重要な設計判�
 
 ### 1 トランザクションでの伝票 + 在庫更新
 
-入庫明細の `OnSubmitAsync` などで `inventory` の `current_stock` を更新する SQL を発行するとき、**伝票本体の Submit と同じ DB トランザクション**で実行する必要があります。CLB の `ExecuteSqlField` / `OnAfterSubmitAsync` はデフォルトで同一トランザクションに乗ります。
+入庫明細の `OnSubmitAsync` などで `inventory` の `current_stock` を更新する SQL を発行するとき、**伝票本体の Submit と同じ DB トランザクション**で実行する必要があります。Elaphos の `ExecuteSqlField` / `OnAfterSubmitAsync` はデフォルトで同一トランザクションに乗ります。
 
 ### 楽観ロックは絶対更新側にだけ付ける
 

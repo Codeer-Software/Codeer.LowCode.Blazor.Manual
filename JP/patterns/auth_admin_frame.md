@@ -21,7 +21,7 @@ PageFrame の分割で実現するため、モジュール側というよりは 
 | `AdminFrame` | 管理者向け (UserReadCondition で制限) | ユーザー管理 / 削除監査 (管理) / 承認経路マスタ / **メインへ戻る** |
 | `AdminHome` モジュール | 管理画面のホーム | `UserReadCondition` に「`CurrentUser.IsAdmin == true`」等を書いて、管理者だけアクセス可 |
 
-## CLB ではこう作る
+## Elaphos ではこう作る
 
 ### 1. PageFrame を 2 つ用意
 

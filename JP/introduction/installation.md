@@ -2,9 +2,9 @@
 
 ## 1. Visual Studio 拡張機能をインストール
 
-Codeer.LowCode.Blazor はプロジェクトテンプレートとして Visual Studio Marketplace で配布しています。
+Elaphos はプロジェクトテンプレートとして Visual Studio Marketplace で配布しています。
 
-- [Codeer.LowCode.Blazor.Templates（Visual Studio Marketplace）](https://marketplace.visualstudio.com/items?itemName=Codeer.LowCodeBlazor)
+- [Elaphos Templates（Visual Studio Marketplace）](https://marketplace.visualstudio.com/items?itemName=Codeer.LowCodeBlazor)
 
 Visual Studio の拡張機能管理画面から直接インストールすることもできます。
 

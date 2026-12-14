@@ -1,6 +1,6 @@
 # デザイナ
 
-Codeer.LowCode.Blazor の**デザイナ**は、ローコード実行エンジンで動かす画面や機能を作成するための**ビジュアルエディタ**です。WPF アプリケーションとして配布され、内部に Blazor WebView を持つハイブリッド構成です。
+Elaphos の**デザイナ**は、ローコード実行エンジンで動かす画面や機能を作成するための**ビジュアルエディタ**です。WPF アプリケーションとして配布され、内部に Blazor WebView を持つハイブリッド構成です。
 
 <img src="../../Image/BlazorDesignerVs.png" width=800>
 

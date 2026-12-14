@@ -1,8 +1,10 @@
-# Codeer.LowCode.Blazor
+# Elaphos
+
+（NuGet パッケージ ID：`Codeer.LowCode.Blazor`）
 
 <img src="Image/lc_logo.png">
 
-Codeer.LowCode.Blazor は、**Blazor アプリにローコード機能を組み込むためのライブラリ**です。
+Elaphos は、**Blazor アプリにローコード機能を組み込むためのライブラリ**です。
 デザイナで画面やデータモデルを設定し、ホットリロードで Web アプリに即反映できます。
 
 [サンプルギャラリー](https://lowcodedemo.azurewebsites.net/) ・ [YouTube チュートリアル](https://youtu.be/MchuOxWYR1o?si=7I9FfQB55dP9ctY-) ・ [製品ページ](https://www.codeer.co.jp/LowCode)
@@ -28,7 +30,7 @@ Windows 専用です。試用にライセンス登録は不要です（デザイ
 
 | あなたの状況 | 最短ルート |
 |---|---|
-| **まず何ができるか知りたい** | → [Codeer.LowCode.Blazor とは](JP/introduction/what_is_lowcode.md) |
+| **まず何ができるか知りたい** | → [Elaphos とは](JP/introduction/what_is_lowcode.md) |
 | **とりあえず動かしてみたい** | → [クイックスタート（10 分）](JP/quickstart/quickstart.md) |
 | **環境構築を Claude Code に任せたい** | → [Claude Code に全部やらせる](JP/quickstart/quickstart.md#claude-code-に環境構築を任せる) |
 | **段階的に力をつけたい** | → [チュートリアル](#3-チュートリアル段階的に学ぶ) |
@@ -40,9 +42,9 @@ Windows 専用です。試用にライセンス登録は不要です（デザイ
 
 ## 1. はじめに
 
-Codeer.LowCode.Blazor を触り始める前に、全体像を掴むためのセクションです。
+Elaphos を触り始める前に、全体像を掴むためのセクションです。
 
-- [Codeer.LowCode.Blazor とは](JP/introduction/what_is_lowcode.md) — できること・3 つの開発スタイル・対応 DB
+- [Elaphos とは](JP/introduction/what_is_lowcode.md) — できること・3 つの開発スタイル・対応 DB
 - [コア概念](JP/introduction/concepts.md) — PageFrame / Module / Field / Layout / Script の関係
 - [入手とライセンス](JP/introduction/installation.md) — Visual Studio 拡張のインストール・ライセンス種別
 - [オプション: VS Code を使う](JP/overview/vscode.md) — Visual Studio の代わりに VS Code で開発・ビルド・発行
@@ -80,7 +82,7 @@ Codeer.LowCode.Blazor を触り始める前に、全体像を掴むためのセ�
 
 - [アプリ作成パターン一覧](JP/patterns/patterns.md)
 
-  標準パターン集 (`PatternShowcase`) を起点にした全パターンを網羅。A〜K の 11 カテゴリ (アプリの基本13個 / 検索 / リスト系 / 一覧ページ / ダイアログ・通知 / 画面レイアウト / 入力UX / 可視化・ダッシュボード / 出力 / 別フレーム / **認証・権限・承認** 4個別) を「アプリの作り → データ構造 → モジュール構成 → CLB ではこう作る」の流れで解説
+  標準パターン集 (`PatternShowcase`) を起点にした全パターンを網羅。A〜K の 11 カテゴリ (アプリの基本13個 / 検索 / リスト系 / 一覧ページ / ダイアログ・通知 / 画面レイアウト / 入力UX / 可視化・ダッシュボード / 出力 / 別フレーム / **認証・権限・承認** 4個別) を「アプリの作り → データ構造 → モジュール構成 → Elaphos ではこう作る」の流れで解説
 
 ### 業務テンプレート（アプリのたたき台）
 
@@ -338,7 +340,7 @@ Codeer.LowCode.Blazor を触り始める前に、全体像を掴むためのセ�
 
 ## ライセンス情報
 
-Codeer.LowCode.Blazor のライセンスは以下の通りです。
+Elaphos のライセンスは以下の通りです。
 
 - **試用版**: 評価目的のみ 30 日間無料
 - **商用利用**: 開発・本番運用ともにライセンス購入が必要

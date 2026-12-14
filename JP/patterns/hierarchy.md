@@ -27,7 +27,7 @@ departments
 |---|---|---|
 | `Department` | `departments` | `Parent` (`LinkField` → 同じ `Department` モジュール) で自己参照 |
 
-## CLB ではこう作る
+## Elaphos ではこう作る
 
 `LinkField` の `SearchCondition.ModuleName` に **自モジュール名 (自分自身)** を指定。`parent_id` が NULL を許容する設計に。
 

@@ -1,7 +1,7 @@
 # Databaseからモジュールを作成する
 
 ## 使用シーン
-すでに既存のデータベースをお持ちで、速やかにCodeer.LowCode.Blazorアプリと連携して使用したい場合は、「Databaseからモジュールを作成」機能をご利用ください。
+すでに既存のデータベースをお持ちで、速やかにElaphosアプリと連携して使用したい場合は、「Databaseからモジュールを作成」機能をご利用ください。
 
 ## 操作方法
 ### 本チュートリアルは以下のデータベースが存在し、[DesignerSettings](../designer/designer_settings.md)ファイルでDataSources情報が設定完了していることを前提とします。

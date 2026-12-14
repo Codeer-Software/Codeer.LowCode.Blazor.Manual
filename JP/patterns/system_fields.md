@@ -6,7 +6,7 @@
 
 
 <img src="../../Image/web/patterns/system_fields.png" alt="システムフィールド (作成日時/更新日時) の詳細画面" style="border: 1px solid #ccc;" width="800">
-- 通常の編集画面でユーザーが意識する必要なし (CLB が裏で自動セット)
+- 通常の編集画面でユーザーが意識する必要なし (Elaphos が裏で自動セット)
 - 詳細画面に「作成: 2026-01-15 田中」「更新: 2026-01-20 山田」のような表示を出すことが多い
 
 ## 支えるデータ構造
@@ -27,11 +27,11 @@ sample_items
 |---|---|---|
 | `SystemFieldsSample` | `sample_items` | `CreatedAt` / `UpdatedAt` (DateTime) / `Creator` / `Updater` (LinkField → ユーザー) |
 
-これらは CLB の **予約名** (綴り厳密一致) で動作する。
+これらは Elaphos の **予約名** (綴り厳密一致) で動作する。
 
-## CLB ではこう作る
+## Elaphos ではこう作る
 
-予約名でフィールドを定義するだけ。CLB が Submit 時に自動セットする (スクリプト不要):
+予約名でフィールドを定義するだけ。Elaphos が Submit 時に自動セットする (スクリプト不要):
 
 | フィールド名 (予約名) | 型 | 動作 |
 |---|---|---|
@@ -53,7 +53,7 @@ sample_items
 ## 落とし穴
 
 - フィールド名は予約名の **綴りそのまま**。`CreatedDate` 等の任意名だと自動セットされない
-- スクリプトで `Creator.Value = CurrentUser.Id.Value` のように代入する必要はない (CLB が自動で入れる)
+- スクリプトで `Creator.Value = CurrentUser.Id.Value` のように代入する必要はない (Elaphos が自動で入れる)
 
 ## 関連ドキュメント
 

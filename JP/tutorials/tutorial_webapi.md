@@ -57,7 +57,7 @@ void PostalCode_OnDataChanged()
 
 ## Part 2. サーバー側にカスタム WebAPI を追加する
 
-Codeer.LowCode.Blazor のテンプレートは ASP.NET Core ベースなので、**普通に Controller を書けます**。
+Elaphos のテンプレートは ASP.NET Core ベースなので、**普通に Controller を書けます**。
 
 ### Step 1. `.Server` プロジェクトに Controller を追加
 

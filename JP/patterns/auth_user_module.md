@@ -24,7 +24,7 @@ app_users  (プレーンなユーザーテーブル。ASP.NET Identity ではな
 └── is_active   BOOLEAN
 ```
 
-`AppUser` はテンプレートの Cookie 認証が使う**プレーンな `app_users` テーブル**に紐づく (ASP.NET Identity ではない)。認証の実装は [Extras](https://github.com/Codeer-Software/Codeer.LowCode.Blazor.Extras/blob/main/docs/Authentication.md) (MIT) が提供する。CLB の `app.clprj` の `CurrentUserModuleDesignName: "AppUser"` で「現在のログインユーザー = AppUser のレコード」と紐づけ、スクリプトから `CurrentUser.表示名.Value` のようにアクセスできるようになる。
+`AppUser` はテンプレートの Cookie 認証が使う**プレーンな `app_users` テーブル**に紐づく (ASP.NET Identity ではない)。認証の実装は [Extras](https://github.com/Codeer-Software/Codeer.LowCode.Blazor.Extras/blob/main/docs/Authentication.md) (MIT) が提供する。Elaphos の `app.clprj` の `CurrentUserModuleDesignName: "AppUser"` で「現在のログインユーザー = AppUser のレコード」と紐づけ、スクリプトから `CurrentUser.表示名.Value` のようにアクセスできるようになる。
 
 ## モジュールとテーブルの対応
 
@@ -34,7 +34,7 @@ app_users  (プレーンなユーザーテーブル。ASP.NET Identity ではな
 | `MyProfile` | (なし、表示専用) | ログイン中ユーザーの自分用情報表示 + パスワード変更ボタン |
 | `ChangePasswordDialog` | `app_users` (同じテーブル) | 自分のパスワードだけ更新できるダイアログ用モジュール |
 
-## CLB ではこう作る
+## Elaphos ではこう作る
 
 - **AppUser モジュール**: 通常の CRUD モジュールとして `app_users` テーブルに紐づける。パスワードは PasswordField (平文入力欄。DB 列なし) に入力し、`LoginAccountContractField` (ログインアカウント契約) が保存時にハッシュ / ソルトを書く
 - **ログインアカウント契約 (`LoginAccountContractField`、Extras)** を AppUser の Fields に 1 つ置く。ログイン ID / 表示名 / 有効フラグ / パスワード入力欄と、ハッシュ・ソルトの列を宣言する。UI を持たない宣言だけのフィールドで、レイアウトには出さない (テンプレートの AppUser は配置済み)

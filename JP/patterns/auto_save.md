@@ -27,7 +27,7 @@ auto_save_memos
 |---|---|---|
 | `AutoSaveMemo` | `auto_save_memos` | `Title` / `Body` などの通常フィールド + `AutoSubmitField` (UI に表示しない裏方フィールド) |
 
-## CLB ではこう作る
+## Elaphos ではこう作る
 
 - 通常の CRUD モジュールとして定義
 - **`AutoSubmitFieldDesign`** をフィールドに 1 つ追加。これがあるとフィールド変更時の自動 Submit が有効になる

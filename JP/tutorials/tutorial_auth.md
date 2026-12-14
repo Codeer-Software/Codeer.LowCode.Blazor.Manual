@@ -7,7 +7,7 @@
 - 認証 = **誰か**を特定する仕組み（ログイン）
 - 認可 = **何ができるか**を制御する仕組み（アクセス権）
 
-Codeer.LowCode.Blazor では、**認証はホストアプリ側** (テンプレートが生成するコードと MIT の Extras) で行い、**認可はデザイナで設定**します。認証は Cookie 認証のコードがテンプレートに含まれています ([認証の全体像](https://github.com/Codeer-Software/Codeer.LowCode.Blazor.Extras/blob/main/docs/Authentication.md))。
+Elaphos では、**認証はホストアプリ側** (テンプレートが生成するコードと MIT の Extras) で行い、**認可はデザイナで設定**します。認証は Cookie 認証のコードがテンプレートに含まれています ([認証の全体像](https://github.com/Codeer-Software/Codeer.LowCode.Blazor.Extras/blob/main/docs/Authentication.md))。
 
 ![認証・認可の全体像](../authorization/images/authorization.png)
 
@@ -16,7 +16,7 @@ Codeer.LowCode.Blazor では、**認証はホストアプリ側** (テンプレ�
 ## 前提
 
 - [はじめてのモジュール作成](first_module.md) を完了している
-- プロジェクトを Visual Studio テンプレート（`Codeer.LowCode.Blazor`）で作成している
+- プロジェクトを Visual Studio テンプレート（`Elaphos`）で作成している
   （ログインは最初から含まれる。初期ユーザーは [ログインとユーザーの初期設定](../authorization/auth_getting_started.md) 参照）
 
 ---
@@ -135,7 +135,7 @@ DataWrite: CurrentUser.Id.Value == this.Creator.Value
 
 ## 認証について（ライブラリの外）
 
-認証は Codeer.LowCode.Blazor 本体の機能ではなく、テンプレートが生成するホストのコードと MIT の Extras にあります。
+認証は Elaphos 本体の機能ではなく、テンプレートが生成するホストのコードと MIT の Extras にあります。
 特別なカスタマイズが不要なら、テンプレートのまま使えます。
 
 Cookie 認証のテンプレートには次のような実装が含まれます:
@@ -149,7 +149,7 @@ Cookie 認証のテンプレートには次のような実装が含まれます:
 
 ### 独自認証に差し替えたい場合
 
-Entra ID / Google / AWS Cognito / OpenID Connect は設定だけで足せます ([外部ログイン](https://github.com/Codeer-Software/Codeer.LowCode.Blazor.Extras/blob/main/docs/ExternalLogin.md))。それ以外の社内 SSO・JWT などもホスト側のコードを書き換えれば対応できます。Codeer.LowCode.Blazor が要求するのは「現在のユーザーの Id を返せること」だけです。
+Entra ID / Google / AWS Cognito / OpenID Connect は設定だけで足せます ([外部ログイン](https://github.com/Codeer-Software/Codeer.LowCode.Blazor.Extras/blob/main/docs/ExternalLogin.md))。それ以外の社内 SSO・JWT などもホスト側のコードを書き換えれば対応できます。Elaphos が要求するのは「現在のユーザーの Id を返せること」だけです。
 
 ---
 

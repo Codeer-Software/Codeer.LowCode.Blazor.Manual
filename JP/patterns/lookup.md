@@ -29,7 +29,7 @@ shops                          shop_types
 | `Shop` | `shops` | 参照する側 | `ShopTypeRef` (`LinkField` → `ShopType`) で FK を保持 |
 | `ShopType` | `shop_types` | 参照される側 (マスタ) | 通常の CRUD モジュール |
 
-## CLB ではこう作る
+## Elaphos ではこう作る
 
 参照する側 (`Shop`) に `LinkField` を1つ追加:
 - `DbColumn`: 外部キー列名 (`shop_type_id`)

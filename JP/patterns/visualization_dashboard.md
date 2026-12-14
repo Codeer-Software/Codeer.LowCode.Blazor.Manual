@@ -38,7 +38,7 @@ projects                 tasks
                          └── sort_index
 ```
 
-### CLB ではこう作る
+### Elaphos ではこう作る
 
 - 親モジュール (`Project`) の詳細レイアウトに GanttField / TaskBoardField を置く
 - 検索条件の対象モジュールに子モジュール (`Task`) を指定し、条件で「子の FK = 親の `Id.Value`」に絞る (ListField の明細と同じ設定)
