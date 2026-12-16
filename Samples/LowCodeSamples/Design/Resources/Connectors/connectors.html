@@ -17,6 +17,7 @@
   .cn-step b { display: block; color: #052767; }
   .cn-svc { background: #fff; border: 1px solid #e5e7eb; border-radius: 14px; padding: 16px 18px; margin: 0 0 16px; box-shadow: 0 1px 2px rgba(0,0,0,.04); }
   .cn-svc h3 { font-size: 1.15rem; font-weight: 800; color: #052767; margin: 0 0 4px; }
+  .cn-new { display: inline-block; background: #e8590c; color: #fff; font-size: .7rem; font-weight: 700; border-radius: 999px; padding: 1px 9px; margin-left: 10px; vertical-align: middle; }
   .cn-svc h3 small { font-size: .8rem; font-weight: 400; color: #6b7280; margin-left: 8px; }
   .cn-svc > p { margin: 0 0 8px; font-size: .9rem; line-height: 1.7; color: #374151; }
   .cn-tags { display: flex; flex-wrap: wrap; gap: 6px; margin: 0 0 12px; }
@@ -35,9 +36,9 @@
 </style>
 <div class="cn">
   <div class="cn-hero">
-    <h2>kintone も Salesforce も、DB と同じように。</h2>
+    <h2>kintone も Salesforce も Microsoft 365 も、DB と同じように。</h2>
     <p>いま使っているクラウドサービスや業務パッケージのデータを、ローコードの画面からそのまま読み書きできます。データを移し替える必要はありません。接続先を登録すれば、あとは DB のテーブルと同じ手順で画面ができあがります。</p>
-    <div class="cn-uses"><span>kintone</span><span>Salesforce</span><span>Oracle NetSuite</span><span>プリザンター</span><span>Claris FileMaker</span><span>desknet's NEO</span></div>
+    <div class="cn-uses"><span>Microsoft 365 (SharePoint・Teams)</span><span>kintone</span><span>Salesforce</span><span>Oracle NetSuite</span><span>プリザンター</span><span>Claris FileMaker</span><span>desknet's NEO</span></div>
   </div>
 
   <p class="cn-h">うれしいこと</p>
@@ -46,8 +47,9 @@
     <div class="cn-card"><i class="bi bi-diagram-3"></i><b>複数のサービスと DB を 1 つのアプリに</b><p>顧客は kintone、受注は基幹の DB、といった組み合わせも 1 つのアプリにまとめられます。画面ごとに別のシステムを開く必要がなくなります。</p></div>
     <div class="cn-card"><i class="bi bi-layout-text-window-reverse"></i><b>画面は業務に合わせて自由に</b><p>レイアウト・入力チェック・権限・Excel 帳票・スクリプトなど、ローコードの機能をそのまま使えます。サービス標準の画面では足りない業務画面を、上に載せて作れます。</p></div>
     <div class="cn-card"><i class="bi bi-plug"></i><b>接続先の改造は不要</b><p>各サービスが公開している API でつなぎます。接続先にプラグインやスクリプトを入れる必要はありません。</p></div>
-    <div class="cn-card"><i class="bi bi-person-check"></i><b>いつものアカウントでログイン</b><p>どのコネクターも、そのサービスのアカウントでアプリにログインできるようにする部品つき。利用者にアプリ用の ID とパスワードを新しく覚えてもらう必要がありません。</p></div>
+    <div class="cn-card"><i class="bi bi-person-check"></i><b>いつものアカウントでログイン</b><p>kintone・Salesforce・NetSuite・プリザンター・FileMaker・desknet's NEO のコネクターは、そのサービスのアカウントでアプリにログインできるようにする部品つき。利用者にアプリ用の ID とパスワードを新しく覚えてもらう必要がありません。</p></div>
     <div class="cn-card"><i class="bi bi-paperclip"></i><b>明細も添付ファイルも</b><p>kintone のテーブルや desknet's NEO の表部品は明細として親と一緒に読み書き。レコードに付いた添付ファイルを扱うフィールドも用意しています。</p></div>
+    <div class="cn-card"><i class="bi bi-bell"></i><b>Teams に通知が届く</b><p>アプリでメンションされると、その人の Microsoft Teams に通知が届きます。クリックすれば、そのレコードの画面へ。アプリを開いていない人にも気付いてもらえます。</p></div>
     <div class="cn-card"><i class="bi bi-code-slash"></i><b>無い接続先は作れる</b><p>コネクターの仕組みは公開しています。ここに無いサービスや社内システムの API にも、C# でコネクターを書いてつなげられます。</p></div>
   </div>
 
@@ -61,6 +63,25 @@
 
   <p class="cn-h">対応しているサービス</p>
   <p class="cn-note">下の画面は、各サービスの検証用の模擬サーバーにつないだサンプルアプリを撮影したものです (このデモサイトからは各サービスに接続していません)。画面のデータは架空のものです。配色は各サービスの雰囲気に合わせて変えてあります。</p>
+
+  <div class="cn-svc">
+    <h3>Microsoft 365 <small>SharePoint Online・Microsoft Teams</small><span class="cn-new">NEW</span></h3>
+    <p>SharePoint Online のリストを、そのままモジュールにします。選択肢の列は選択肢として、ほかのリストを参照する列は参照として扱えます。アプリからは、Microsoft Teams の「アクティビティ」に通知を送れます。</p>
+    <div class="cn-tags"><span>SharePoint のリストの読み書き</span><span>参照の列・選択肢の列</span><span>同時更新の検出</span><span>Teams に通知</span><span>メンションを Teams に届ける</span></div>
+    <div class="cn-shots">
+      <figure><img src="/api/module_data/resource?resource=Connectors/m365_1.jpg" alt="SharePoint のリストの案件の詳細で、連絡の欄に担当者へのメンションを書いた画面" loading="lazy" /><figcaption>案件の詳細。SharePoint のリストの行を、業務に合わせた画面で編集できます。「連絡」の欄で @ を付けて人を選ぶと、その人の Teams に通知が届きます。</figcaption></figure>
+      <figure><img src="/api/module_data/resource?resource=Connectors/m365_2.jpg" alt="SharePoint のリストの案件の金額を、取引先と区分で集計した画面" loading="lazy" /><figcaption>取引先 × 区分、受注月 × 区分の集計表。SharePoint のリストのデータをそのまま集計できます。</figcaption></figure>
+    </div>
+    <div class="cn-design">
+      <b>Teams への通知は、こう届きます</b>
+      <div class="cn-flow">
+        <div class="cn-step"><b>アプリでメンション</b>コメントや連絡の欄で @ を付けて相手を選び、保存します。</div>
+        <div class="cn-step"><b>Teams に通知</b>相手の Teams の「アクティビティ」に、「○○ さんがあなたをメンションしました」と届きます。</div>
+        <div class="cn-step"><b>クリックでその画面へ</b>通知をクリックすると、アプリのそのレコードの画面へ進めます。</div>
+      </div>
+      <p class="cn-note" style="margin:0">Microsoft Graph を、Microsoft Entra ID のアプリの登録で呼びます。Teams の通知には、通知を受け取るための Teams アプリの配布が要ります。承認の依頼や期限のお知らせなど、メンション以外の通知も C# から送れます。</p>
+    </div>
+  </div>
 
   <div class="cn-svc">
     <h3>kintone</h3>
