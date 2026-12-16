@@ -29,9 +29,9 @@ searcher.AddGreaterThanOrEqual(e => e.OrderedOn.Value, new DateOnly(2026, 4, 1))
 
 var agg = new ModuleAggregator<Order>();
 agg.Where(searcher);                 // 条件 (省略可。ModuleSearcher の条件だけを使う。並び・件数は使わない)
-agg.GroupBy(e => e.Status);          // まとめる項目 (.Value は省略できる)
-agg.GroupByMonth(e => e.OrderedOn);  // 日付・日時は単位を選ぶ
-var amount = agg.Sum(e => e.Amount); // 集計値。戻り値は値の番号 (0 始まり)
+agg.GroupBy(e => e.Status.Value);          // まとめる項目 (.Value まで書く)
+agg.GroupByMonth(e => e.OrderedOn.Value);  // 日付・日時は単位を選ぶ
+var amount = agg.Sum(e => e.Amount.Value); // 集計値。戻り値は値の番号 (0 始まり)
 var count = agg.Count("件数");
 agg.OrderByMeasureDescending(amount);
 agg.Limit(50);
@@ -83,12 +83,12 @@ if (result.IsLimited) Logger.Info($"{result.GroupCount} 件中 {result.Rows.Coun
 
 ```csharp
 var byStatus = new ModuleAggregator<Order>();
-byStatus.GroupBy(e => e.Status);
+byStatus.GroupBy(e => e.Status.Value);
 byStatus.Count();
 
 var byMonth = new ModuleAggregator<Order>();
-byMonth.GroupByMonth(e => e.OrderedOn);
-byMonth.Sum(e => e.Amount);
+byMonth.GroupByMonth(e => e.OrderedOn.Value);
+byMonth.Sum(e => e.Amount.Value);
 
 var response = BatchAggregator.Execute(byStatus, byMonth);
 var r1 = response.GetAt(0);        // AggregateResult
