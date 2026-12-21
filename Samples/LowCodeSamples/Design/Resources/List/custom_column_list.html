@@ -1,0 +1,30 @@
+<style>
+  .ccl { font-family: inherit; color: #1f2937; }
+  .ccl p { margin: 0 0 8px; line-height: 1.7; }
+  .ccl ul { margin: 0 0 8px; padding-left: 1.4em; line-height: 1.7; }
+  .ccl pre { background: #f6f8fa; border: 1px solid #e5e7eb; border-radius: 8px; padding: 10px 12px; font-size: .82rem; line-height: 1.55; overflow-x: auto; margin: 0 0 8px; }
+</style>
+<div class="ccl">
+  <p>カスタム列リストは、<b>列も行もスクリプトから渡す</b>一覧です。どの列を出すかを実行時に決められるので、条件によって列を足したり外したりする画面や、保存先の決まっていない表を作れます。</p>
+  <ul>
+    <li>列は <code>AddColumn</code> で足し、<code>RemoveColumn</code> で外します。モジュールの項目を指定すると、その項目の型・見出し・書式を借ります (下の「カテゴリ」は選択の列になります)。名前だけで足した列は文字の列です (下の「メモ」)。</li>
+    <li>行は <code>SetRows</code> で渡します。一覧は自分では読み込みも保存もしません。</li>
+    <li>編集された行は <code>GetModifiedRows</code> で取り出して、スクリプトで保存します。保存の前なら <code>RejectChanges</code> で元に戻せます。</li>
+  </ul>
+  <pre>// 列を決めて、行を渡す
+Grid.AddColumn("商品コード", "商品マスタ", "商品コード");
+Grid.AddColumn("商品名", "商品マスタ", "商品名");
+Grid.AddColumn("価格", "商品マスタ", "価格");
+var search = new ModuleSearcher&lt;商品マスタ&gt;();
+Grid.SetRows(search.ExecuteRaw());
+
+// 変更した行をスクリプトで保存する
+foreach (var row in Grid.GetModifiedRows())
+{
+    var item = new 商品マスタ();
+    item.Id.Value = row["Id"].Value;
+    item.Reload();
+    item.商品名.Value = row["商品名"].Value;
+    item.Submit();
+}</pre>
+</div>

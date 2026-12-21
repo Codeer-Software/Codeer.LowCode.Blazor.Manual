@@ -12,7 +12,12 @@ namespace LowCodeSamples.Server.Services
 
         public DataService()
         {
-            DbAccess = new DbAccessor(SystemConfig.Instance.DataSources);
+            DbAccess = new DbAccessor(SystemConfig.Instance.DataSources)
+            {
+                //1 つのリクエストで DB から読む量の上限 (値の大きさの概算。実際のメモリはこの数倍)。超えた読み出しはエラーになる。
+                //サーバーのメモリに合わせて変える。0 にすると無制限
+                MaxReadBytes = 1L << 30,
+            };
             TemporaryFileManager = new TemporaryFileManager(DbAccess, SystemConfig.Instance.TemporaryFileTableInfo, FileStorageTable.Storages);
             ModuleDataIO = new CustomizedModuleDataIO(DesignerService.GetDesignData(), this, DbAccess, TemporaryFileManager);
         }

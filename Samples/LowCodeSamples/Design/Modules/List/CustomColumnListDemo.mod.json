@@ -1,0 +1,188 @@
+{
+  "Name": "CustomColumnListDemo",
+  "CanCreate": false,
+  "CanDelete": false,
+  "Fields": [
+    {
+      "Text": "カスタム列リスト",
+      "Style": "H3",
+      "Name": "DemoTitle",
+      "TypeFullName": "Codeer.LowCode.Blazor.Repository.Design.LabelFieldDesign"
+    },
+    {
+      "ResourcePath": "List/custom_column_list.html",
+      "Name": "Explain",
+      "TypeFullName": "Codeer.LowCode.Blazor.Repository.Design.MarkupStringFieldDesign"
+    },
+    {
+      "Text": "カテゴリの列を足す",
+      "OnClick": "AddCategory",
+      "Variant": "Secondary",
+      "Name": "カテゴリを足すボタン",
+      "TypeFullName": "Codeer.LowCode.Blazor.Repository.Design.ButtonFieldDesign"
+    },
+    {
+      "Text": "カテゴリの列を外す",
+      "OnClick": "RemoveCategory",
+      "Variant": "Secondary",
+      "Name": "カテゴリを外すボタン",
+      "TypeFullName": "Codeer.LowCode.Blazor.Repository.Design.ButtonFieldDesign"
+    },
+    {
+      "CanUpdate": true,
+      "IsInMemorySort": true,
+      "EmptyText": "行がありません",
+      "OnDataChanged": "Grid_OnDataChanged",
+      "Name": "Grid",
+      "TypeFullName": "Codeer.LowCode.Blazor.Repository.Design.CustomColumnListFieldDesign"
+    },
+    {
+      "IsViewOnly": true,
+      "Name": "State",
+      "TypeFullName": "Codeer.LowCode.Blazor.Repository.Design.TextFieldDesign"
+    },
+    {
+      "Text": "保存",
+      "OnClick": "Save",
+      "Variant": "Primary",
+      "Name": "保存ボタン",
+      "TypeFullName": "Codeer.LowCode.Blazor.Repository.Design.ButtonFieldDesign"
+    },
+    {
+      "Text": "変更を取り消す",
+      "OnClick": "Reject",
+      "Variant": "Secondary",
+      "Name": "取り消しボタン",
+      "TypeFullName": "Codeer.LowCode.Blazor.Repository.Design.ButtonFieldDesign"
+    }
+  ],
+  "DetailLayouts": {
+    "": {
+      "OnAfterInitialization": "InitData",
+      "Layout": {
+        "Name": "",
+        "Padding": {
+          "Top": 12,
+          "Bottom": 12,
+          "Left": 16,
+          "Right": 16
+        },
+        "Rows": [
+          {
+            "Columns": [
+              {
+                "Layout": {
+                  "FieldName": "DemoTitle",
+                  "Name": "",
+                  "TypeFullName": "Codeer.LowCode.Blazor.Repository.Design.FieldLayoutDesign"
+                }
+              }
+            ]
+          },
+          {
+            "Columns": [
+              {
+                "Layout": {
+                  "FieldName": "Explain",
+                  "Name": "",
+                  "TypeFullName": "Codeer.LowCode.Blazor.Repository.Design.FieldLayoutDesign"
+                },
+                "IgnoreContentWidth": true
+              }
+            ]
+          },
+          {
+            "Columns": [
+              {
+                "Layout": {
+                  "Name": "",
+                  "IsFlowLayout": true,
+                  "Rows": [
+                    {
+                      "Columns": [
+                        {
+                          "Layout": {
+                            "FieldName": "カテゴリを足すボタン",
+                            "Name": "",
+                            "TypeFullName": "Codeer.LowCode.Blazor.Repository.Design.FieldLayoutDesign"
+                          },
+                          "Width": 220
+                        },
+                        {
+                          "Layout": {
+                            "FieldName": "カテゴリを外すボタン",
+                            "Name": "",
+                            "TypeFullName": "Codeer.LowCode.Blazor.Repository.Design.FieldLayoutDesign"
+                          },
+                          "Width": 220
+                        }
+                      ]
+                    }
+                  ],
+                  "TypeFullName": "Codeer.LowCode.Blazor.Repository.Design.GridLayoutDesign"
+                }
+              }
+            ]
+          },
+          {
+            "Height": 420,
+            "Columns": [
+              {
+                "Layout": {
+                  "FieldName": "Grid",
+                  "Name": "",
+                  "TypeFullName": "Codeer.LowCode.Blazor.Repository.Design.FieldLayoutDesign"
+                },
+                "IgnoreContentWidth": true
+              }
+            ]
+          },
+          {
+            "Columns": [
+              {
+                "Layout": {
+                  "Name": "",
+                  "IsFlowLayout": true,
+                  "Rows": [
+                    {
+                      "Columns": [
+                        {
+                          "Layout": {
+                            "FieldName": "保存ボタン",
+                            "Name": "",
+                            "TypeFullName": "Codeer.LowCode.Blazor.Repository.Design.FieldLayoutDesign"
+                          },
+                          "Width": 140
+                        },
+                        {
+                          "Layout": {
+                            "FieldName": "取り消しボタン",
+                            "Name": "",
+                            "TypeFullName": "Codeer.LowCode.Blazor.Repository.Design.FieldLayoutDesign"
+                          },
+                          "Width": 160
+                        },
+                        {
+                          "Layout": {
+                            "FieldName": "State",
+                            "Name": "",
+                            "TypeFullName": "Codeer.LowCode.Blazor.Repository.Design.FieldLayoutDesign"
+                          },
+                          "Width": 200
+                        }
+                      ]
+                    }
+                  ],
+                  "TypeFullName": "Codeer.LowCode.Blazor.Repository.Design.GridLayoutDesign"
+                }
+              }
+            ]
+          }
+        ],
+        "TypeFullName": "Codeer.LowCode.Blazor.Repository.Design.GridLayoutDesign"
+      }
+    }
+  },
+  "ListLayouts": {},
+  "PageTitle": "カスタム列リスト"
+}

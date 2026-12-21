@@ -1,0 +1,115 @@
+{
+  "Name": "DataViewDemo",
+  "CanCreate": false,
+  "CanDelete": false,
+  "Fields": [
+    {
+      "ResourcePath": "DataView/dataview_hero.html",
+      "Name": "Hero",
+      "TypeFullName": "Codeer.LowCode.Blazor.Repository.Design.MarkupStringFieldDesign"
+    },
+    {
+      "ListFieldName": "表",
+      "ModuleName": "顧客",
+      "Name": "データビュー",
+      "TypeFullName": "Codeer.LowCode.Blazor.Repository.Design.DataViewFieldDesign"
+    },
+    {
+      "CanUpdate": true,
+      "IsInMemorySort": true,
+      "EmptyText": "データがありません",
+      "Name": "表",
+      "TypeFullName": "Codeer.LowCode.Blazor.Repository.Design.CustomColumnListFieldDesign"
+    },
+    {
+      "Text": "保存",
+      "Name": "保存ボタン",
+      "TypeFullName": "Codeer.LowCode.Blazor.Repository.Design.SubmitButtonFieldDesign"
+    }
+  ],
+  "DetailLayouts": {
+    "": {
+      "Layout": {
+        "Name": "",
+        "Rows": [
+          {
+            "Columns": [
+              {
+                "Layout": {
+                  "FieldName": "Hero",
+                  "Name": "",
+                  "TypeFullName": "Codeer.LowCode.Blazor.Repository.Design.FieldLayoutDesign"
+                },
+                "IgnoreContentWidth": true
+              }
+            ]
+          },
+          {
+            "Columns": [
+              {
+                "Layout": {
+                  "Name": "",
+                  "IsBordered": true,
+                  "Padding": {
+                    "Top": 12,
+                    "Bottom": 12,
+                    "Left": 16,
+                    "Right": 16
+                  },
+                  "Rows": [
+                    {
+                      "Columns": [
+                        {
+                          "Layout": {
+                            "FieldName": "データビュー",
+                            "Name": "",
+                            "TypeFullName": "Codeer.LowCode.Blazor.Repository.Design.FieldLayoutDesign"
+                          }
+                        }
+                      ]
+                    },
+                    {
+                      "Height": 440,
+                      "Columns": [
+                        {
+                          "Layout": {
+                            "FieldName": "表",
+                            "Name": "",
+                            "TypeFullName": "Codeer.LowCode.Blazor.Repository.Design.FieldLayoutDesign"
+                          },
+                          "IgnoreContentWidth": true
+                        }
+                      ]
+                    },
+                    {
+                      "Columns": [
+                        {
+                          "Layout": {
+                            "FieldName": "保存ボタン",
+                            "Name": "",
+                            "TypeFullName": "Codeer.LowCode.Blazor.Repository.Design.FieldLayoutDesign"
+                          },
+                          "Width": 160
+                        },
+                        {
+                          "Layout": {
+                            "Name": "",
+                            "TypeFullName": "Codeer.LowCode.Blazor.Repository.Design.FieldLayoutDesign"
+                          }
+                        }
+                      ]
+                    }
+                  ],
+                  "TypeFullName": "Codeer.LowCode.Blazor.Repository.Design.GridLayoutDesign"
+                }
+              }
+            ]
+          }
+        ],
+        "TypeFullName": "Codeer.LowCode.Blazor.Repository.Design.GridLayoutDesign"
+      }
+    }
+  },
+  "ListLayouts": {},
+  "PageTitle": "データビュー"
+}
