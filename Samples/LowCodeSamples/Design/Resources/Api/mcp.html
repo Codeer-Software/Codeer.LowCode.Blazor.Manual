@@ -1,0 +1,69 @@
+<style>
+  .apd { font-family: inherit; color: #1f2937; }
+  .apd-hero { background: linear-gradient(120deg, #0f3b57 0%, #1f6f8b 55%, #35b0ab 100%); color: #fff; border-radius: 14px; padding: 26px 28px; margin: 0 0 18px; }
+  .apd-hero h2 { font-size: 1.7rem; font-weight: 800; margin: 0 0 8px; line-height: 1.35; }
+  .apd-hero p { margin: 0; font-size: 1rem; line-height: 1.75; opacity: .95; }
+  .apd-uses { display: flex; flex-wrap: wrap; gap: 8px; margin: 14px 0 0; }
+  .apd-uses span { background: rgba(255,255,255,.16); border: 1px solid rgba(255,255,255,.35); border-radius: 999px; padding: 3px 12px; font-size: .85rem; }
+  .apd-h { font-size: 1.1rem; font-weight: 700; color: #0f3b57; margin: 18px 0 10px; border-left: 4px solid #35b0ab; padding-left: 8px; }
+  .apd-cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 12px; margin: 0 0 6px; }
+  .apd-card { background: #fff; border: 1px solid #e5e7eb; border-radius: 12px; padding: 14px 16px; box-shadow: 0 1px 2px rgba(0,0,0,.04); }
+  .apd-card em { font-style: normal; display: inline-block; width: 26px; height: 26px; line-height: 26px; text-align: center; border-radius: 50%; background: #1f6f8b; color: #fff; font-weight: 700; margin-right: 6px; }
+  .apd-card b { color: #0f3b57; font-size: 1rem; }
+  .apd-card p { margin: 6px 0 0; font-size: .87rem; line-height: 1.65; color: #4b5563; }
+  .apd-shot { display: block; width: 100%; max-width: 1000px; height: auto; border: 1px solid #d1d5db; border-radius: 10px; box-shadow: 0 2px 8px rgba(0,0,0,.08); margin: 4px 0 14px; }
+  .apd-note { font-size: .85rem; color: #6b7280; margin: 8px 0 12px; line-height: 1.7; }
+  .apd-info { background: #f0f9ff; border: 1px solid #bae6fd; border-radius: 10px; padding: 10px 14px; font-size: .9rem; line-height: 1.7; color: #0c4a6e; margin: 0 0 14px; }
+  .apd pre { background: #0f172a; color: #e2e8f0; border-radius: 10px; padding: 14px 16px; font-size: .82rem; line-height: 1.6; overflow-x: auto; margin: 0 0 10px; white-space: pre; }
+  .apd code { font-family: Consolas, "Courier New", monospace; }
+  .apd p code, .apd td code, .apd li code { background: #eef2f7; border-radius: 4px; padding: 1px 5px; font-size: .86em; color: #0f3b57; }
+  .apd table { border-collapse: collapse; width: 100%; font-size: .88rem; margin: 0 0 10px; }
+  .apd th, .apd td { border: 1px solid #e5e7eb; padding: 7px 10px; text-align: left; vertical-align: top; line-height: 1.6; }
+  .apd th { background: #f3f6f9; color: #0f3b57; white-space: nowrap; }
+  .apd-scroll { overflow-x: auto; }
+  .apd ul { margin: 0 0 10px; padding-left: 1.3em; font-size: .9rem; line-height: 1.8; }
+</style>
+<div class="apd">
+  <div class="apd-hero">
+    <h2>AI アシスタントから、業務データをそのまま使う。</h2>
+    <p>アプリを MCP (Model Context Protocol) のサーバーにできます。Claude などの MCP に対応したクライアントに URL を登録すると、いつもの AI との会話の中で、アプリのデータを調べる・集計する・登録することができます。動くのは、ログインした人の権限の範囲だけです。</p>
+    <div class="apd-uses"><span>「今月の受注を得意先ごとに」</span><span>「この商談の経緯をまとめて」</span><span>「在庫が少ない商品は?」</span><span>議事録から活動履歴を登録</span><span>読むだけの設定もできる</span></div>
+  </div>
+  <div class="apd-info">このデモサイトでは MCP の口を開いていません (誰でも入れる公開サイトのため)。このページでは、開いたときにできることを紹介します。アプリの中で AI と話す機能は、メニューの「AI」のデモで実際に試せます。</div>
+
+  <p class="apd-h">うれしいこと</p>
+  <div class="apd-cards">
+    <div class="apd-card"><b>権限は画面と同じ</b><p>AI が読める・書けるのは、ログインした人が画面で読める・書けるデータだけです。AI のために権限を決め直す必要はありません。</p></div>
+    <div class="apd-card"><b>ログインはいつもの画面で</b><p>URL を登録すると、ブラウザにアプリのログイン画面と同意画面が出ます。パスワード・外部アカウントでのログイン・二要素認証が、そのまま使えます。</p></div>
+    <div class="apd-card"><b>アプリのことは AI が自分で調べる</b><p>どんなデータと項目があるか・必須や候補・リンクの関係を、AI が道具で読み取ります。業務の決まりごとは、文書で渡せます。</p></div>
+    <div class="apd-card"><b>書き込みは許した人だけ</b><p>つなげる人と、書き込みを許すかは、ユーザーの画面のチェックで決めます。チェックを入れなければ、読むだけです。</p></div>
+    <div class="apd-card"><b>誰が何をしたかが残る</b><p>監査ログを使うアプリでは、AI が道具を呼ぶたびに、対象のデータとつないだクライアントが記録されます。</p></div>
+    <div class="apd-card"><b>プログラムからも</b><p>人がログインしない連携には、画面で発行した ID と秘密でつなげます。自社のエージェントや定期実行の処理から使えます。</p></div>
+  </div>
+
+  <p class="apd-h">つなぎ方</p>
+  <p class="apd-note">Claude Code では、次の 2 行です。claude.ai では、コネクターの設定にカスタムコネクターとして URL を追加します。</p>
+<pre><code>claude mcp add --transport http myapp https://app.example.com/mcp
+claude mcp login myapp</code></pre>
+
+  <p class="apd-h">AI が使う道具</p>
+  <div class="apd-scroll">
+  <table>
+    <tr><th>道具</th><th>内容</th></tr>
+    <tr><td><code>list_modules</code> / <code>describe_module</code></td><td>使えるデータの一覧と、項目 (型・必須・文字数・候補・書けるか)・リンク・明細・できる操作</td></tr>
+    <tr><td><code>read_document</code></td><td>業務の説明の文書を読む (用語の意味・状態の進め方・番号の付け方など)</td></tr>
+    <tr><td><code>find_records</code> / <code>get_record</code></td><td>条件・並び・ページでレコードを読む / 1 件を明細ごと読む</td></tr>
+    <tr><td><code>aggregate_records</code> / <code>cross_tab</code></td><td>集計・クロス集計</td></tr>
+    <tr><td><code>search_records</code></td><td>意味検索 (言葉が違っても、内容の近いものを探す)</td></tr>
+    <tr><td><code>create_record</code> / <code>update_record</code> / <code>delete_record</code></td><td>レコードの追加・更新・削除。書き込みを許された人の接続にだけ出ます</td></tr>
+  </table>
+  </div>
+
+  <p class="apd-h">会話の例</p>
+  <div class="apd-cards">
+    <div class="apd-card"><b>調べる</b><p>「受注確度が高いのに、2 週間動きのない商談を教えて」<br>→ 商談と活動履歴を条件で読み、担当者ごとに並べて答えます。</p></div>
+    <div class="apd-card"><b>集計する</b><p>「今期の受注金額を、担当者ごと・月ごとに表にして」<br>→ 集計の道具で数え、表にして返します。行を全部読むわけではないので、件数が多くても使えます。</p></div>
+    <div class="apd-card"><b>登録する</b><p>「この議事録から、活動履歴を登録して」<br>→ 項目の型や候補を確かめてから登録します。値が合わなければ、どの項目の何が誤りかが AI に返ります。</p></div>
+  </div>
+  <p class="apd-note">更新には楽観ロックが効きます。AI が読んだ後にほかの人が変えていれば、保存しません。</p>
+</div>

@@ -1,0 +1,38 @@
+<style>
+  .apd { font-family: inherit; color: #1f2937; }
+  .apd-hero { background: linear-gradient(120deg, #0f3b57 0%, #1f6f8b 55%, #35b0ab 100%); color: #fff; border-radius: 14px; padding: 26px 28px; margin: 0 0 18px; }
+  .apd-hero h2 { font-size: 1.7rem; font-weight: 800; margin: 0 0 8px; line-height: 1.35; }
+  .apd-hero p { margin: 0; font-size: 1rem; line-height: 1.75; opacity: .95; }
+  .apd-uses { display: flex; flex-wrap: wrap; gap: 8px; margin: 14px 0 0; }
+  .apd-uses span { background: rgba(255,255,255,.16); border: 1px solid rgba(255,255,255,.35); border-radius: 999px; padding: 3px 12px; font-size: .85rem; }
+  .apd-h { font-size: 1.1rem; font-weight: 700; color: #0f3b57; margin: 18px 0 10px; border-left: 4px solid #35b0ab; padding-left: 8px; }
+  .apd-cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 12px; margin: 0 0 6px; }
+  .apd-card { background: #fff; border: 1px solid #e5e7eb; border-radius: 12px; padding: 14px 16px; box-shadow: 0 1px 2px rgba(0,0,0,.04); }
+  .apd-card em { font-style: normal; display: inline-block; width: 26px; height: 26px; line-height: 26px; text-align: center; border-radius: 50%; background: #1f6f8b; color: #fff; font-weight: 700; margin-right: 6px; }
+  .apd-card b { color: #0f3b57; font-size: 1rem; }
+  .apd-card p { margin: 6px 0 0; font-size: .87rem; line-height: 1.65; color: #4b5563; }
+  .apd-shot { display: block; width: 100%; max-width: 1000px; height: auto; border: 1px solid #d1d5db; border-radius: 10px; box-shadow: 0 2px 8px rgba(0,0,0,.08); margin: 4px 0 14px; }
+  .apd-note { font-size: .85rem; color: #6b7280; margin: 8px 0 12px; line-height: 1.7; }
+  .apd-info { background: #f0f9ff; border: 1px solid #bae6fd; border-radius: 10px; padding: 10px 14px; font-size: .9rem; line-height: 1.7; color: #0c4a6e; margin: 0 0 14px; }
+  .apd pre { background: #0f172a; color: #e2e8f0; border-radius: 10px; padding: 14px 16px; font-size: .82rem; line-height: 1.6; overflow-x: auto; margin: 0 0 10px; white-space: pre; }
+  .apd code { font-family: Consolas, "Courier New", monospace; }
+  .apd p code, .apd td code, .apd li code { background: #eef2f7; border-radius: 4px; padding: 1px 5px; font-size: .86em; color: #0f3b57; }
+  .apd table { border-collapse: collapse; width: 100%; font-size: .88rem; margin: 0 0 10px; }
+  .apd th, .apd td { border: 1px solid #e5e7eb; padding: 7px 10px; text-align: left; vertical-align: top; line-height: 1.6; }
+  .apd th { background: #f3f6f9; color: #0f3b57; white-space: nowrap; }
+  .apd-scroll { overflow-x: auto; }
+  .apd ul { margin: 0 0 10px; padding-left: 1.3em; font-size: .9rem; line-height: 1.8; }
+</style>
+<div class="apd">
+  <div class="apd-hero">
+    <h2>アプリの説明書が、ボタン 1 つで手に入る。</h2>
+    <p>どの画面に何があるか・項目の型や必須、候補の値・画面の操作のしかたを、Markdown のファイルにまとめて zip でダウンロードできます。設計と、ログインしている人の権限から自動で作られるので、手で書く必要も、古くなる心配もありません。</p>
+    <div class="apd-uses"><span>引き継ぎの資料に</span><span>利用者向けの手引きの元に</span><span>ほかの道具に読み込ませる</span><span>業務の手順書も一緒に配れる</span><span>見えるのは自分の権限の範囲だけ</span></div>
+  </div>
+  <p class="apd-h">うれしいこと</p>
+  <div class="apd-cards">
+    <div class="apd-card"><b>書かなくていい</b><p>画面を直せば、次にダウンロードしたメタデータも変わります。資料を直し忘れることがありません。</p></div>
+    <div class="apd-card"><b>権限のとおりに出る</b><p>載るのは、ログインしている人が使える画面と項目だけです。見せてはいけないものは入りません。</p></div>
+    <div class="apd-card"><b>業務の説明も足せる</b><p>設計からは分からない決まりごと (状態の進め方・番号の付け方など) や手順書のフォルダを、同じ zip に入れて配れます。</p></div>
+  </div>
+</div>

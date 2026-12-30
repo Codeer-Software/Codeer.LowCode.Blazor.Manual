@@ -1,0 +1,72 @@
+<style>
+  .apd { font-family: inherit; color: #1f2937; }
+  .apd-hero { background: linear-gradient(120deg, #0f3b57 0%, #1f6f8b 55%, #35b0ab 100%); color: #fff; border-radius: 14px; padding: 26px 28px; margin: 0 0 18px; }
+  .apd-hero h2 { font-size: 1.7rem; font-weight: 800; margin: 0 0 8px; line-height: 1.35; }
+  .apd-hero p { margin: 0; font-size: 1rem; line-height: 1.75; opacity: .95; }
+  .apd-uses { display: flex; flex-wrap: wrap; gap: 8px; margin: 14px 0 0; }
+  .apd-uses span { background: rgba(255,255,255,.16); border: 1px solid rgba(255,255,255,.35); border-radius: 999px; padding: 3px 12px; font-size: .85rem; }
+  .apd-h { font-size: 1.1rem; font-weight: 700; color: #0f3b57; margin: 18px 0 10px; border-left: 4px solid #35b0ab; padding-left: 8px; }
+  .apd-cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 12px; margin: 0 0 6px; }
+  .apd-card { background: #fff; border: 1px solid #e5e7eb; border-radius: 12px; padding: 14px 16px; box-shadow: 0 1px 2px rgba(0,0,0,.04); }
+  .apd-card em { font-style: normal; display: inline-block; width: 26px; height: 26px; line-height: 26px; text-align: center; border-radius: 50%; background: #1f6f8b; color: #fff; font-weight: 700; margin-right: 6px; }
+  .apd-card b { color: #0f3b57; font-size: 1rem; }
+  .apd-card p { margin: 6px 0 0; font-size: .87rem; line-height: 1.65; color: #4b5563; }
+  .apd-shot { display: block; width: 100%; max-width: 1000px; height: auto; border: 1px solid #d1d5db; border-radius: 10px; box-shadow: 0 2px 8px rgba(0,0,0,.08); margin: 4px 0 14px; }
+  .apd-note { font-size: .85rem; color: #6b7280; margin: 8px 0 12px; line-height: 1.7; }
+  .apd-info { background: #f0f9ff; border: 1px solid #bae6fd; border-radius: 10px; padding: 10px 14px; font-size: .9rem; line-height: 1.7; color: #0c4a6e; margin: 0 0 14px; }
+  .apd pre { background: #0f172a; color: #e2e8f0; border-radius: 10px; padding: 14px 16px; font-size: .82rem; line-height: 1.6; overflow-x: auto; margin: 0 0 10px; white-space: pre; }
+  .apd code { font-family: Consolas, "Courier New", monospace; }
+  .apd p code, .apd td code, .apd li code { background: #eef2f7; border-radius: 4px; padding: 1px 5px; font-size: .86em; color: #0f3b57; }
+  .apd table { border-collapse: collapse; width: 100%; font-size: .88rem; margin: 0 0 10px; }
+  .apd th, .apd td { border: 1px solid #e5e7eb; padding: 7px 10px; text-align: left; vertical-align: top; line-height: 1.6; }
+  .apd th { background: #f3f6f9; color: #0f3b57; white-space: nowrap; }
+  .apd-scroll { overflow-x: auto; }
+  .apd ul { margin: 0 0 10px; padding-left: 1.3em; font-size: .9rem; line-height: 1.8; }
+</style>
+<div class="apd">
+  <p class="apd-h">複数の資料から、AI エージェントに入力してもらう</p>
+  <p class="apd-note">手元の AI エージェント (下の画面は Claude Code) に、メール・打ち合わせメモ・価格表を読ませて 1 つの見積にまとめさせ、この画面に JSON で入れた例です。入力欄は 1 つも操作していません。</p>
+  <img class="apd-shot" src="/api/module_data/resource?resource=Api/json_transfer_agent.png" alt="AI エージェントが資料から見積を作って、画面に JSON で入力したところ" />
+  <div class="apd-cards">
+    <div class="apd-card"><b><em>1</em>資料を読む</b><p>お客さんからの依頼のメール、その後の打ち合わせメモ、価格表。数量はメモの変更で直し、単価は価格表から引きます。</p></div>
+    <div class="apd-card"><b><em>2</em>1 つの JSON にまとめる</b><p>「JSON コピー」で取り出した JSON を手本に、件名・顧客名・見積日・状態・備考・明細 6 行を 1 つの JSON にします。</p></div>
+    <div class="apd-card"><b><em>3</em>JSON 貼り付けで入れる</b><p>画面の「JSON 貼り付け」に入れるだけで、全部の項目と明細が一度に入ります。保存は、人が内容を確かめてから押します。</p></div>
+  </div>
+  <p class="apd-note">伝えた言葉は「資料フォルダのメール・打ち合わせメモ・価格表から見積をまとめて、開いている画面に JSON で入力して」だけです。</p>
+
+  <p class="apd-h">貼り付けて試す JSON</p>
+  <p class="apd-note">下の JSON を「JSON 貼り付け」の入力欄に貼ると、件名と状態が変わり、明細が 2 行に入れ替わります。顧客名・見積日・備考は書いていないので、そのまま残ります。</p>
+<pre><code>{
+  "Name": "JsonTransferDemo",
+  "Fields": {
+    "件名": { "Value": "会議室の増設工事", "TypeFullName": "Codeer.LowCode.Blazor.Repository.Data.TextFieldData" },
+    "状態": { "Value": "提出済", "TypeFullName": "Codeer.LowCode.Blazor.Repository.Data.SelectFieldData" },
+    "明細": {
+      "Children": [
+        { "Name": "JsonTransferDemoLine", "Fields": {
+          "品名": { "Value": "会議テーブル 2400", "TypeFullName": "Codeer.LowCode.Blazor.Repository.Data.TextFieldData" },
+          "数量": { "Value": 2, "TypeFullName": "Codeer.LowCode.Blazor.Repository.Data.NumberFieldData" },
+          "単価": { "Value": 98000, "TypeFullName": "Codeer.LowCode.Blazor.Repository.Data.NumberFieldData" },
+          "金額": { "Value": 196000, "TypeFullName": "Codeer.LowCode.Blazor.Repository.Data.NumberFieldData" } } },
+        { "Name": "JsonTransferDemoLine", "Fields": {
+          "品名": { "Value": "ミーティングチェア", "TypeFullName": "Codeer.LowCode.Blazor.Repository.Data.TextFieldData" },
+          "数量": { "Value": 16, "TypeFullName": "Codeer.LowCode.Blazor.Repository.Data.NumberFieldData" },
+          "単価": { "Value": 18500, "TypeFullName": "Codeer.LowCode.Blazor.Repository.Data.NumberFieldData" },
+          "金額": { "Value": 296000, "TypeFullName": "Codeer.LowCode.Blazor.Repository.Data.NumberFieldData" } } }
+      ],
+      "TypeFullName": "Codeer.LowCode.Blazor.Repository.Data.ListFieldData"
+    }
+  }
+}</code></pre>
+
+  <p class="apd-h">JSON の決まり</p>
+  <ul>
+    <li>形は、画面のデータそのままです。項目ごとに、値 (<code>Value</code>) とデータの型の名前 (<code>TypeFullName</code>) を書きます。「JSON コピー」で取り出したものを直すのが確実です</li>
+    <li>書いていない項目は変わりません。変えたい項目だけ書けば足ります</li>
+    <li>明細などの一覧を書くときは、残したい行を全部書きます (書いていない行は外れます)。一覧を変えないなら、一覧の項目ごと書きません</li>
+    <li>ほかの画面の JSON・画面に無い項目・型の合わない値があるときは、何も変えずに理由を知らせます。途中まで入ることはありません</li>
+    <li>入れた値は、画面で入力したのと同じ扱いです。保存するまで DB には入りません</li>
+  </ul>
+
+  <p class="apd-note">この部品はブラウザの中だけで動きます。貼り付けた JSON がどこかへ送られることはありません。</p>
+</div>

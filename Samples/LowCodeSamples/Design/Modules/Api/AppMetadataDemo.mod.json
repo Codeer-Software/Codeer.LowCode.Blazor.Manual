@@ -1,0 +1,141 @@
+{
+  "Name": "AppMetadataDemo",
+  "CanCreate": false,
+  "CanDelete": false,
+  "Fields": [
+    {
+      "ResourcePath": "Api/app_metadata_hero.html",
+      "Name": "Hero",
+      "TypeFullName": "Codeer.LowCode.Blazor.Repository.Design.MarkupStringFieldDesign"
+    },
+    {
+      "Text": "実際にダウンロードしてみる",
+      "Style": "H5",
+      "Name": "RunHead",
+      "TypeFullName": "Codeer.LowCode.Blazor.Repository.Design.LabelFieldDesign"
+    },
+    {
+      "Text": "営業支援 (SFA) の 4 つのデータ (商談・顧客・顧客担当者・活動履歴) のメタデータを zip でダウンロードします。中身は、このデモの設計とログインしている人の権限から、その場で作られます。",
+      "Name": "RunDesc",
+      "TypeFullName": "Codeer.LowCode.Blazor.Repository.Design.LabelFieldDesign"
+    },
+    {
+      "Text": "メタデータをダウンロード",
+      "Variant": "Primary",
+      "ModuleNames": [
+        "商談",
+        "顧客",
+        "顧客担当者",
+        "活動履歴"
+      ],
+      "Name": "メタデータ",
+      "TypeFullName": "Codeer.LowCode.Blazor.Extras.Designs.AppMetadataFieldDesign"
+    },
+    {
+      "ResourcePath": "Api/app_metadata_explain.html",
+      "Name": "Explain",
+      "TypeFullName": "Codeer.LowCode.Blazor.Repository.Design.MarkupStringFieldDesign"
+    }
+  ],
+  "DetailLayouts": {
+    "": {
+      "Layout": {
+        "Name": "",
+        "Rows": [
+          {
+            "Columns": [
+              {
+                "Layout": {
+                  "FieldName": "Hero",
+                  "Name": "",
+                  "TypeFullName": "Codeer.LowCode.Blazor.Repository.Design.FieldLayoutDesign"
+                },
+                "IgnoreContentWidth": true
+              }
+            ]
+          },
+          {
+            "Columns": [
+              {
+                "Layout": {
+                  "Name": "",
+                  "IsBordered": true,
+                  "Padding": {
+                    "Top": 12,
+                    "Bottom": 12,
+                    "Left": 16,
+                    "Right": 16
+                  },
+                  "Rows": [
+                    {
+                      "Columns": [
+                        {
+                          "Layout": {
+                            "FieldName": "RunHead",
+                            "Name": "",
+                            "TypeFullName": "Codeer.LowCode.Blazor.Repository.Design.FieldLayoutDesign"
+                          }
+                        }
+                      ]
+                    },
+                    {
+                      "Columns": [
+                        {
+                          "Layout": {
+                            "FieldName": "RunDesc",
+                            "Name": "",
+                            "TypeFullName": "Codeer.LowCode.Blazor.Repository.Design.FieldLayoutDesign"
+                          }
+                        }
+                      ]
+                    },
+                    {
+                      "Margin": {
+                        "Top": 8
+                      },
+                      "Columns": [
+                        {
+                          "Layout": {
+                            "FieldName": "メタデータ",
+                            "Name": "",
+                            "TypeFullName": "Codeer.LowCode.Blazor.Repository.Design.FieldLayoutDesign"
+                          },
+                          "Width": 280
+                        },
+                        {
+                          "Layout": {
+                            "Name": "",
+                            "TypeFullName": "Codeer.LowCode.Blazor.Repository.Design.FieldLayoutDesign"
+                          }
+                        }
+                      ]
+                    }
+                  ],
+                  "TypeFullName": "Codeer.LowCode.Blazor.Repository.Design.GridLayoutDesign"
+                }
+              }
+            ]
+          },
+          {
+            "Margin": {
+              "Top": 16
+            },
+            "Columns": [
+              {
+                "Layout": {
+                  "FieldName": "Explain",
+                  "Name": "",
+                  "TypeFullName": "Codeer.LowCode.Blazor.Repository.Design.FieldLayoutDesign"
+                },
+                "IgnoreContentWidth": true
+              }
+            ]
+          }
+        ],
+        "TypeFullName": "Codeer.LowCode.Blazor.Repository.Design.GridLayoutDesign"
+      }
+    }
+  },
+  "ListLayouts": {},
+  "PageTitle": "アプリのメタデータ"
+}

@@ -1,0 +1,105 @@
+<style>
+  .apd { font-family: inherit; color: #1f2937; }
+  .apd-hero { background: linear-gradient(120deg, #0f3b57 0%, #1f6f8b 55%, #35b0ab 100%); color: #fff; border-radius: 14px; padding: 26px 28px; margin: 0 0 18px; }
+  .apd-hero h2 { font-size: 1.7rem; font-weight: 800; margin: 0 0 8px; line-height: 1.35; }
+  .apd-hero p { margin: 0; font-size: 1rem; line-height: 1.75; opacity: .95; }
+  .apd-uses { display: flex; flex-wrap: wrap; gap: 8px; margin: 14px 0 0; }
+  .apd-uses span { background: rgba(255,255,255,.16); border: 1px solid rgba(255,255,255,.35); border-radius: 999px; padding: 3px 12px; font-size: .85rem; }
+  .apd-h { font-size: 1.1rem; font-weight: 700; color: #0f3b57; margin: 18px 0 10px; border-left: 4px solid #35b0ab; padding-left: 8px; }
+  .apd-cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 12px; margin: 0 0 6px; }
+  .apd-card { background: #fff; border: 1px solid #e5e7eb; border-radius: 12px; padding: 14px 16px; box-shadow: 0 1px 2px rgba(0,0,0,.04); }
+  .apd-card em { font-style: normal; display: inline-block; width: 26px; height: 26px; line-height: 26px; text-align: center; border-radius: 50%; background: #1f6f8b; color: #fff; font-weight: 700; margin-right: 6px; }
+  .apd-card b { color: #0f3b57; font-size: 1rem; }
+  .apd-card p { margin: 6px 0 0; font-size: .87rem; line-height: 1.65; color: #4b5563; }
+  .apd-shot { display: block; width: 100%; max-width: 1000px; height: auto; border: 1px solid #d1d5db; border-radius: 10px; box-shadow: 0 2px 8px rgba(0,0,0,.08); margin: 4px 0 14px; }
+  .apd-note { font-size: .85rem; color: #6b7280; margin: 8px 0 12px; line-height: 1.7; }
+  .apd-info { background: #f0f9ff; border: 1px solid #bae6fd; border-radius: 10px; padding: 10px 14px; font-size: .9rem; line-height: 1.7; color: #0c4a6e; margin: 0 0 14px; }
+  .apd pre { background: #0f172a; color: #e2e8f0; border-radius: 10px; padding: 14px 16px; font-size: .82rem; line-height: 1.6; overflow-x: auto; margin: 0 0 10px; white-space: pre; }
+  .apd code { font-family: Consolas, "Courier New", monospace; }
+  .apd p code, .apd td code, .apd li code { background: #eef2f7; border-radius: 4px; padding: 1px 5px; font-size: .86em; color: #0f3b57; }
+  .apd table { border-collapse: collapse; width: 100%; font-size: .88rem; margin: 0 0 10px; }
+  .apd th, .apd td { border: 1px solid #e5e7eb; padding: 7px 10px; text-align: left; vertical-align: top; line-height: 1.6; }
+  .apd th { background: #f3f6f9; color: #0f3b57; white-space: nowrap; }
+  .apd-scroll { overflow-x: auto; }
+  .apd ul { margin: 0 0 10px; padding-left: 1.3em; font-size: .9rem; line-height: 1.8; }
+</style>
+<div class="apd">
+  <div class="apd-hero">
+    <h2>作った画面が、そのまま API になる。</h2>
+    <p>ほかの業務システム・夜間のバッチ・自作のツールから、アプリのデータを REST の API で読み書きできます。API のために項目や権限を定義し直す必要はありません。画面のデザインが、そのまま API の形になります。</p>
+    <div class="apd-uses"><span>基幹システムとのデータ連携</span><span>夜間バッチでの取り込み</span><span>BI・集計ツールからの読み出し</span><span>自作のスクリプトからの登録</span><span>OpenAPI の文書つき</span></div>
+  </div>
+  <div class="apd-info">このデモサイトでは API の口を開いていません (誰でも入れる公開サイトのため)。このページでは、開いたときにできることを紹介します。</div>
+
+  <p class="apd-h">うれしいこと</p>
+  <div class="apd-cards">
+    <div class="apd-card"><b>権限は画面と同じ</b><p>読める・書けるデータ、行、項目は、画面で決めた権限のままです。楽観ロック・論理削除・編集履歴・監査ログも、画面で保存したときと同じに働きます。</p></div>
+    <div class="apd-card"><b>モジュールがそのまま資源</b><p>モジュール名と項目名で指します。DB の列名は外に出ません。リンク先の項目 (<code>Customer.Name</code>) や明細も、同じ書き方で読めます。</p></div>
+    <div class="apd-card"><b>読んだ形のまま書ける</b><p>読んだレコードの一部を直して送り返せば、直した所だけが変わります。明細の追加・更新・削除も 1 回の要求で済みます。</p></div>
+    <div class="apd-card"><b>検索も集計も</b><p>条件・並び・ページ送りに加えて、件数や合計を月ごと・得意先ごとにまとめる集計の口もあります。</p></div>
+    <div class="apd-card"><b>つなげる人を画面で決める</b><p>つなげる人と、書き込みを許すかは、ユーザーの画面のチェックで決めます。連携ごとの ID と秘密も、その画面で発行できます。</p></div>
+    <div class="apd-card"><b>ホストは口を開くだけ</b><p>サーバーに数行足せば使えます。URL・応答の形・エラーの形は部品が決めるので、Controller を書く必要はありません。</p></div>
+  </div>
+
+  <p class="apd-h">使える口</p>
+  <div class="apd-scroll">
+  <table>
+    <tr><th>口</th><th>内容</th></tr>
+    <tr><td><code>GET records/{module}</code></td><td>一覧 (条件・並び・項目の指定・ページ送り)</td></tr>
+    <tr><td><code>GET records/{module}/{id}</code></td><td>1 件と、その明細</td></tr>
+    <tr><td><code>POST records/{module}</code></td><td>追加</td></tr>
+    <tr><td><code>PATCH records/{module}/{id}</code></td><td>更新 (書いた項目だけ)</td></tr>
+    <tr><td><code>PUT records/{module}/by/{field}/{value}</code></td><td>キーの値で探して、あれば更新・無ければ追加</td></tr>
+    <tr><td><code>DELETE records/{module}/{id}</code></td><td>削除</td></tr>
+    <tr><td><code>POST records/{module}/aggregate</code></td><td>集計 (件数・合計・平均などを、項目や月ごとにまとめる)</td></tr>
+    <tr><td><code>POST batch</code></td><td>複数の操作を 1 つのトランザクションで</td></tr>
+    <tr><td><code>GET modules</code> / <code>GET modules/{module}</code></td><td>使えるモジュールの一覧と、項目・型・必須・候補の説明</td></tr>
+    <tr><td><code>GET openapi.json</code></td><td>OpenAPI 3.1 の文書</td></tr>
+  </table>
+  </div>
+  <p class="apd-note">このほかに、添付ファイルのアップロード・ダウンロードの口があります。</p>
+
+  <p class="apd-h">読む</p>
+  <p class="apd-note">金額が 1,000 以上の受注を、受注日の新しい順に読みます。</p>
+<pre><code>curl -G -H "Authorization: Bearer $TOKEN" "https://app.example.com/api/v1/records/Order" \
+  --data-urlencode 'filter={"field":"Amount","comparison":"greaterThanOrEqual","value":1000}' \
+  --data-urlencode 'sort=-OrderedOn' \
+  --data-urlencode 'fields=Title,Amount' \
+  --data-urlencode 'limit=200'</code></pre>
+<pre><code>{
+  "records": [
+    { "module": "Order", "id": "12", "version": "bjM",
+      "fields": { "Title": "机", "Amount": 1200 } }
+  ],
+  "nextCursor": "CfDJ8...",
+  "totalCount": 431
+}</code></pre>
+
+  <p class="apd-h">書く</p>
+  <p class="apd-note">受注を、明細 2 行と一緒に追加します。</p>
+<pre><code>curl -X POST -H "Authorization: Bearer $TOKEN" -H "Content-Type: application/json" \
+  "https://app.example.com/api/v1/records/Order" -d '{
+    "fields": { "Title": "机", "Amount": 1200, "Customer": "3",
+      "Items": [ { "fields": { "Product": "天板", "Qty": 1 } },
+                 { "fields": { "Product": "脚", "Qty": 4 } } ] } }'</code></pre>
+  <p class="apd-note">値に誤りがあれば、どの項目の何が誤りかをまとめて返します (必須・文字数・数値の範囲・候補に無い値など)。</p>
+<pre><code>{
+  "status": 400, "code": "validation_failed",
+  "errors": [ { "path": "Items[0].Qty", "code": "out_of_range", "message": "値が範囲 (1 ～ ) の外です。" } ]
+}</code></pre>
+
+  <p class="apd-h">集計する</p>
+  <p class="apd-note">得意先ごと・月ごとの、受注の件数と金額の合計。</p>
+<pre><code>curl -X POST -H "Authorization: Bearer $TOKEN" -H "Content-Type: application/json" \
+  "https://app.example.com/api/v1/records/Order/aggregate" -d '{
+    "groupBy":  [ { "field": "Customer" }, { "field": "OrderedOn", "dateUnit": "month" } ],
+    "measures": [ { "function": "count" }, { "function": "sum", "field": "Amount" } ] }'</code></pre>
+
+  <p class="apd-h">つなぐまでの流れ</p>
+  <div class="apd-cards">
+    <div class="apd-card"><b><em>1</em>ユーザーを用意する</b><p>その連携のためのユーザーを作り、ユーザーの画面で「キーでのアクセスを許可」「REST アクセスを許可」をオンにします。書き込みもするなら「書き込みを許可」も。</p></div>
+    <div class="apd-card"><b><em>2</em>ID と秘密を発行する</b><p>同じ画面の「ID と秘密を発行」を押します。秘密は 1 回だけ表示されます。サーバーの再起動は要りません。</p></div>
+    <div class="apd-card"><b><em>3</em>トークンをもらって呼ぶ</b><p>ID と秘密でアクセストークンをもらい、<code>Authorization: Bearer</code> を付けて呼びます。つないだプログラムは、そのユーザーの権限で動きます。</p></div>
+  </div>
+  <p class="apd-note">やめさせたいときは、チェックを外すか、秘密を作り直します。その時点から使えなくなります。</p>
+</div>

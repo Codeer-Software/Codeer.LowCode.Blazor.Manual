@@ -1,0 +1,58 @@
+{
+  "Name": "JsonTransferDemoLine",
+  "Fields": [
+    {
+      "DisplayName": "品名",
+      "Name": "品名",
+      "TypeFullName": "Codeer.LowCode.Blazor.Repository.Design.TextFieldDesign"
+    },
+    {
+      "Format": "#,##0",
+      "OnDataChanged": "Calc",
+      "DisplayName": "数量",
+      "Name": "数量",
+      "TypeFullName": "Codeer.LowCode.Blazor.Repository.Design.NumberFieldDesign"
+    },
+    {
+      "Format": "#,##0",
+      "OnDataChanged": "Calc",
+      "DisplayName": "単価",
+      "Name": "単価",
+      "TypeFullName": "Codeer.LowCode.Blazor.Repository.Design.NumberFieldDesign"
+    },
+    {
+      "Format": "#,##0",
+      "DisplayName": "金額",
+      "Name": "金額",
+      "TypeFullName": "Codeer.LowCode.Blazor.Repository.Design.NumberFieldDesign"
+    }
+  ],
+  "ListLayouts": {
+    "": {
+      "Elements": [
+        [
+          {
+            "FieldName": "品名",
+            "Label": "品名"
+          },
+          {
+            "FieldName": "数量",
+            "Label": "数量",
+            "Width": 110
+          },
+          {
+            "FieldName": "単価",
+            "Label": "単価",
+            "Width": 130
+          },
+          {
+            "FieldName": "金額",
+            "Label": "金額",
+            "Width": 150,
+            "IsViewOnly": true
+          }
+        ]
+      ]
+    }
+  }
+}

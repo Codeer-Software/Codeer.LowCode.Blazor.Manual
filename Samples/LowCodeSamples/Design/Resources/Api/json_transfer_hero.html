@@ -1,0 +1,39 @@
+<style>
+  .apd { font-family: inherit; color: #1f2937; }
+  .apd-hero { background: linear-gradient(120deg, #0f3b57 0%, #1f6f8b 55%, #35b0ab 100%); color: #fff; border-radius: 14px; padding: 26px 28px; margin: 0 0 18px; }
+  .apd-hero h2 { font-size: 1.7rem; font-weight: 800; margin: 0 0 8px; line-height: 1.35; }
+  .apd-hero p { margin: 0; font-size: 1rem; line-height: 1.75; opacity: .95; }
+  .apd-uses { display: flex; flex-wrap: wrap; gap: 8px; margin: 14px 0 0; }
+  .apd-uses span { background: rgba(255,255,255,.16); border: 1px solid rgba(255,255,255,.35); border-radius: 999px; padding: 3px 12px; font-size: .85rem; }
+  .apd-h { font-size: 1.1rem; font-weight: 700; color: #0f3b57; margin: 18px 0 10px; border-left: 4px solid #35b0ab; padding-left: 8px; }
+  .apd-cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 12px; margin: 0 0 6px; }
+  .apd-card { background: #fff; border: 1px solid #e5e7eb; border-radius: 12px; padding: 14px 16px; box-shadow: 0 1px 2px rgba(0,0,0,.04); }
+  .apd-card em { font-style: normal; display: inline-block; width: 26px; height: 26px; line-height: 26px; text-align: center; border-radius: 50%; background: #1f6f8b; color: #fff; font-weight: 700; margin-right: 6px; }
+  .apd-card b { color: #0f3b57; font-size: 1rem; }
+  .apd-card p { margin: 6px 0 0; font-size: .87rem; line-height: 1.65; color: #4b5563; }
+  .apd-shot { display: block; width: 100%; max-width: 1000px; height: auto; border: 1px solid #d1d5db; border-radius: 10px; box-shadow: 0 2px 8px rgba(0,0,0,.08); margin: 4px 0 14px; }
+  .apd-note { font-size: .85rem; color: #6b7280; margin: 8px 0 12px; line-height: 1.7; }
+  .apd-info { background: #f0f9ff; border: 1px solid #bae6fd; border-radius: 10px; padding: 10px 14px; font-size: .9rem; line-height: 1.7; color: #0c4a6e; margin: 0 0 14px; }
+  .apd pre { background: #0f172a; color: #e2e8f0; border-radius: 10px; padding: 14px 16px; font-size: .82rem; line-height: 1.6; overflow-x: auto; margin: 0 0 10px; white-space: pre; }
+  .apd code { font-family: Consolas, "Courier New", monospace; }
+  .apd p code, .apd td code, .apd li code { background: #eef2f7; border-radius: 4px; padding: 1px 5px; font-size: .86em; color: #0f3b57; }
+  .apd table { border-collapse: collapse; width: 100%; font-size: .88rem; margin: 0 0 10px; }
+  .apd th, .apd td { border: 1px solid #e5e7eb; padding: 7px 10px; text-align: left; vertical-align: top; line-height: 1.6; }
+  .apd th { background: #f3f6f9; color: #0f3b57; white-space: nowrap; }
+  .apd-scroll { overflow-x: auto; }
+  .apd ul { margin: 0 0 10px; padding-left: 1.3em; font-size: .9rem; line-height: 1.8; }
+</style>
+<div class="apd">
+  <div class="apd-hero">
+    <h2>画面のデータを、JSON でまとめて出し入れ。</h2>
+    <p>入力欄を 1 つずつ埋める代わりに、画面のデータを JSON で取り出し、JSON で入れられます。部品を画面に置くだけで使えます。ほかの道具で作ったデータを貼り付ける・似た内容を別の画面へ写す・生成 AI に下書きを作ってもらう、といった使い方ができます。</p>
+    <div class="apd-uses"><span>メールや PDF の内容から入力</span><span>明細をまとめて差し替え</span><span>似たデータの写し</span><span>変えたい項目だけ書けばよい</span><span>保存は内容を確かめてから</span></div>
+  </div>
+  <p class="apd-h">使い方</p>
+  <div class="apd-cards">
+    <div class="apd-card"><b><em>1</em>JSON コピー</b><p>画面の今のデータ (入力中の値と、明細の行) が、JSON でクリップボードに入ります。</p></div>
+    <div class="apd-card"><b><em>2</em>JSON 貼り付け</b><p>今のデータの JSON が入った入力欄が開きます。書き換えるか、用意した JSON を貼って入れます。</p></div>
+    <div class="apd-card"><b><em>3</em>スキーマ</b><p>この画面の説明 (項目の並びと、JSON での入れ方) をファイルでダウンロードします。AI エージェントに渡すと、入力欄を 1 つずつ調べずに入れられます。</p></div>
+    <div class="apd-card"><b><em>4</em>確かめて保存</b><p>入れた内容は画面に反映されるだけです。目で確かめてから、いつもの保存ボタンで保存します。</p></div>
+  </div>
+</div>
