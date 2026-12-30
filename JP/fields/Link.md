@@ -103,6 +103,27 @@ void Category_OnDataChanged()
 Customer.Value = customerId;
 ```
 
+### リンク先の Field の値を読む
+
+リンク先の Field は、モジュールの `LinkFieldNames` に `Customer.Name` のように追加すると、`Customer.Name.Value` で読めます。
+ただし、値が読み込まれるのは次のどちらかの Field だけです。レコードを開いたときも、リンク先を選び直したときも同じです。
+
+- 表示しているレイアウトに置いてある
+- そのレイアウトの **DataOnlyFields** に入れてある（[詳細設定](../module/module_detail.md) / [一覧設定](../module/module_list.md)）
+
+`LinkFieldNames` に追加しただけの Field は、スクリプトで読んでも空です。画面に出さずスクリプトでだけ使う Field は、**DataOnlyFields** に入れてください。
+
+```csharp
+// Customer.Name を、詳細レイアウトに置くか DataOnlyFields に入れておく
+void Customer_OnDataChanged()
+{
+    CustomerNameAtOrder.Value = Customer.Name.Value;
+}
+```
+
+- DataOnlyFields はレイアウトごとの設定です。詳細と一覧の両方で読むなら、両方に入れます
+- 表示用変数（`DisplayTextVariable`）と同じ Field を読みたいだけなら、`Customer.DisplayText` で読めます（レイアウトにも DataOnlyFields にも入れなくてかまいません）
+
 ---
 
 ## 検索での挙動

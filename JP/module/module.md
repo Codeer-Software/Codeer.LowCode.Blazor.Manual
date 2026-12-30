@@ -37,6 +37,8 @@ DB と連携している場合、各レイアウトで表示するために取�
 
 一覧画面などですべての Field を取得すると非効率なので、**表示だけしない Field は DataOnlyFields** で指定するのが基本です。
 
+LinkField の参照先の Field（`LinkFieldNames` に追加した `Customer.Name` など）も同じです。レイアウトに置くか DataOnlyFields に入れたものだけが取得されるので、スクリプトでだけ使う参照先の Field は DataOnlyFields に入れます。
+
 ---
 
 ## 複数レイアウト

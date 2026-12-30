@@ -99,6 +99,16 @@ CreatedAt / UpdatedAt / Creator / Updater / LogicalDelete / OptimisticLocking �
 
 ---
 
+### LinkField の参照先のフィールドをスクリプトで読むと空になる
+
+**原因**: 参照先のフィールドの値が読み込まれるのは、表示しているレイアウトに置いてあるか、そのレイアウトの **DataOnlyFields** に入れてあるものだけです。`LinkFieldNames` に追加しただけでは読み込まれません。
+
+**対処**: 画面に出さずスクリプトでだけ使うフィールド（例: `Category.Name`）は、使う画面のレイアウトの **DataOnlyFields** に入れます。表示用変数と同じフィールドなら `Category.DisplayText` でも読めます。
+
+詳細: [LinkField](../fields/Link.md#リンク先の-field-の値を読む)
+
+---
+
 ### リストにチェックボックスを置きたい
 
 **原因**: ListField の `CanSelect` は行選択（ハイライト）のためのプロパティで、**チェックボックスではありません**。
