@@ -35,7 +35,7 @@ $title = New-Object System.Text.StringBuilder 256
 $w = $rect.Right - $rect.Left
 $h = $rect.Bottom - $rect.Top
 
-$baseDir = "C:\GitHub\Codeer.LowCode.Blazor.Manual\Image\designer\fields\$Category"
+$baseDir = "D:\GitHub\Codeer.LowCode.Blazor.Manual\Image\designer\fields\$Category"
 if (-not (Test-Path $baseDir)) { New-Item -ItemType Directory -Path $baseDir -Force | Out-Null }
 
 # フル画像を撮る
